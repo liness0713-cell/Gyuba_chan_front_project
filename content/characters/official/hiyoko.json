@@ -1,0 +1,72 @@
+{
+  "slug": "hiyoko",
+  "status": "official",
+  "displayOrder": 5,
+  "species": {
+    "zh": "拟人化Q版小鸡",
+    "ja": "擬人化Qバージョンのひよこ",
+    "en": "Chibi anthropomorphic baby chick"
+  },
+  "name": {
+    "zh": "雏酱",
+    "ja": { "kanji": "雛チャン", "ruby": "ひよこチャン" },
+    "en": "Hiyoko-chan"
+  },
+  "tagline": {
+    "zh": "牛马酱的过去式",
+    "ja": {
+      "kanji": "牛馬チャンの過去の姿",
+      "ruby": "ぎゅうばチャンのかこのすがた"
+    },
+    "en": "Gyuba-chan's past self"
+  },
+  "colorTheme": "#f6f3e2",
+  "bio": {
+    "zh": [
+      "刚孵出没多久的新人，眼睛里塞满了细密又忙碌的小星星，走起路来都带着一股「今天也要加油」的劲头。日语里有个说法叫「ひよこ社員」，专门用来形容像TA这样什么都还不太懂、却什么都想试试看的新人——雏酱，就是这个词活生生的样子。",
+      "还没被现实磨过棱角，简历投出去总觉得下一封就是offer，加班到深夜也能笑着说「这是在积累经验」。旁人看着有点心疼，却又忍不住被这股天真的热乎劲儿感染——毕竟，谁都曾经是雏酱。"
+    ],
+    "ja": [
+      {
+        "kanji": "孵ったばかりの新人。瞳の奥には細かくて忙しない星がぎっしり詰まっていて、歩く姿にもどこか「今日も頑張るぞ」という勢いがある。日本語には「ひよこ社員」という言葉があるけれど、まさに雛チャンは、その言葉がそのまま形になったような存在。",
+        "ruby": "かえったばかりのしんじん。ひとみのおくにはこまかくていそがしないほしがぎっしりつまっていて、あるくすがたにもどこか「きょうもがんばるぞ」といういきおいがある。にほんごには「ひよこしゃいん」ということばがあるけれど、まさにひなチャンは、そのことばがそのままかたちになったようなそんざい。"
+      },
+      {
+        "kanji": "まだ現実に角を削られたことがなく、履歴書を送るたびに「次こそは内定だ」と思っている。夜遅くまで残業しても、「これも経験の積み重ね」と笑って言えてしまう。周りは少し切なくなりながらも、その無邪気な熱意についつい心を動かされる——結局、誰もがかつては雛チャンだったのだから。",
+        "ruby": "まだげんじつにかどをけずられたことがなく、りれきしょをおくるたびに「つぎこそはないていだ」とおもっている。よるおそくまでざんぎょうしても、「これもけいけんのつみかさね」とわらっていえてしまう。まわりはすこしせつなくなりながらも、そのむじゃきなねついについついこころをうごかされる——けっきょく、だれもがかつてはひなチャンだったのだから。"
+      }
+    ],
+    "en": [
+      "A newcomer fresh out of the shell, eyes packed with tiny, restless stars, walking around with a constant \"I've got this\" energy. Japanese has a word for it — \"hiyoko-shain\" (chick employee) — used for new hires who don't quite know what they're doing yet but are eager to try everything anyway. Hiyoko-chan is that word, given a face.",
+      "Reality hasn't worn down the edges yet — every résumé feels like the one that'll land an offer, and even late nights get called \"good experience\" with a smile. It's a little heartbreaking to watch from the outside, but that naive, wholehearted energy is contagious too — after all, everyone was Hiyoko-chan once."
+    ]
+  },
+  "catchphrase": {
+    "zh": "我可以的，再试一次！",
+    "ja": {
+      "kanji": "私、できます！もう一回挑戦します！",
+      "ruby": "わたし、できます！もういっかいちょうせんします！"
+    },
+    "en": "I've got this — one more try!"
+  },
+  "relations": [
+    {
+      "targetSlug": "gyuuba",
+      "label": {
+        "zh": "她的现在式",
+        "ja": { "kanji": "彼女の現在", "ruby": "かのじょのげんざい" },
+        "en": "Her present self"
+      }
+    }
+  ],
+  "images": {
+    "portrait": "/images/characters/hiyoko/portrait.png",
+    "icon": "/images/characters/hiyoko/icon.png",
+    "gallery": [
+      "/images/characters/hiyoko/front.png",
+      "/images/characters/hiyoko/side.png",
+      "/images/characters/hiyoko/back.png"
+    ]
+  },
+  "appearsInStories": []
+}

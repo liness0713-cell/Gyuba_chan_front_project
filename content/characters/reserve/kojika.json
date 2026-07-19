@@ -1,0 +1,59 @@
+{
+  "slug": "kojika",
+  "status": "reserve",
+  "displayOrder": 5,
+  "species": {
+    "zh": "拟人化Q版小鹿",
+    "ja": "擬人化Qバージョンの子鹿",
+    "en": "Chibi anthropomorphic fawn"
+  },
+  "name": {
+    "zh": "小鹿酱",
+    "ja": { "kanji": "子鹿チャン", "ruby": "こじかチャン" },
+    "en": "Kojika-chan"
+  },
+  "tagline": {
+    "zh": "走得不稳，却从没想过要停下来",
+    "ja": {
+      "kanji": "足元は覚束ないけれど、止まろうと思ったことは一度もない",
+      "ruby": "あしもとはおぼつかないけれど、とまろうとおもったことはいちどもない"
+    },
+    "en": "Unsteady on her feet, but never once thought of stopping"
+  },
+  "colorTheme": "#EFDCC8",
+  "bio": {
+    "zh": [
+      "家族里线条最细长、最安静的一位。腿比谁都单薄，走路总是深一脚浅一脚，偶尔打滑，却从没想过要停下来。眼睛没有星星，只有一层薄薄的、快要溢出又没掉下来的水光，情绪都藏在那双眼睛里，不太需要说话。",
+      "手边常带一朵还没开的小花，或一把没撑开的伞——像是在说'还没准备好，但已经在路上了'。话很少，极少数开口的时候，会说：「没关系……摔倒了，那就，慢一点站起来」。她的脆弱不需要被治好，因为那份脆弱本身，就已经很努力了。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で一番線が細く、一番静かな存在。脚は誰よりも華奢で、歩くたびに深く浅く、時々滑ってしまうこともあるけれど、立ち止まろうと思ったことは一度もない。瞳には星はなく、ただうっすらと、こぼれそうでこぼれない水の光があるだけ——感情はすべてその瞳の中にしまわれていて、言葉はあまり要らない。",
+        "ruby": "かぞくのなかでいちばんせんがほそく、いちばんしずかなそんざい。あしはだれよりもきゃしゃで、あるくたびにふかくあさく、ときどきすべってしまうこともあるけれど、たちどまろうとおもったことはいちどもない。ひとみにはほしはなく、ただうっすらと、こぼれそうでこぼれないみずのひかりがあるだけ——かんじょうはすべてそのひとみのなかにしまわれていて、ことばはあまりいらない。"
+      },
+      {
+        "kanji": "手元にはいつも、まだ咲いていない小さな花や、閉じたままの傘を持っている——「まだ準備はできていないけれど、もう歩き出している」とでも言うように。口数は少なく、めったに開かないその口が開くとき、こう言う——「大丈夫……転んだなら、ゆっくり立ち上がればいい」。彼女の脆さは治す必要なんてない。その脆さそのものが、もう十分頑張っている証だから。",
+        "ruby": "てもとにはいつも、まださいていないちいさなはなや、とじたままのかさをもっている——「まだじゅんびはできていないけれど、もうあるきだしている」とでもいうように。くちかずはすくなく、めったにひらかないそのくちがひらくとき、こういう——「だいじょうぶ……ころんだなら、ゆっくりたちあがればいい」。かのじょのもろさはなおすひつようなんてない。そのもろさそのものが、もうじゅうぶんがんばっているあかしだから。"
+      }
+    ],
+    "en": [
+      "The most delicate, quietest member of the family. Her legs are thinner than anyone else's, and every step wobbles a little, sometimes slipping — but she's never once thought of stopping. No stars in her eyes, just a faint watery glow that never quite spills over. Her feelings all live in that gaze; words aren't really necessary.",
+      "She often carries a flower that hasn't bloomed yet, or an umbrella that stays folded shut — as if to say, \"I'm not ready, but I'm already on my way.\" She rarely speaks, but when she does, it's something like: \"It's okay... if you fall, just get up slowly.\" Her fragility doesn't need fixing — that fragility itself is already trying hard enough."
+    ]
+  },
+  "catchphrase": {
+    "zh": "没关系……摔倒了，那就，慢一点站起来",
+    "ja": {
+      "kanji": "大丈夫……転んだなら、ゆっくり立ち上がればいい",
+      "ruby": "だいじょうぶ……ころんだなら、ゆっくりたちあがればいい"
+    },
+    "en": "It's okay... if you fall, just get up slowly"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/kojika/portrait.png",
+    "icon": "/images/characters/kojika/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

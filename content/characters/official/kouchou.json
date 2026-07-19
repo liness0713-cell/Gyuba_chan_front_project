@@ -1,0 +1,63 @@
+{
+  "slug": "kouchou",
+  "status": "official",
+  "displayOrder": 2,
+  "species": {
+    "zh": "拟人化Q版燕子",
+    "ja": "擬人化Qバージョンの燕",
+    "en": "Chibi anthropomorphic swallow"
+  },
+  "name": {
+    "zh": "候鸟酱",
+    "ja": { "kanji": "候鳥チャン", "ruby": "こうちょうチャン" },
+    "en": "Kōchō-chan"
+  },
+  "tagline": {
+    "zh": "什么都能将就，唯独家人不将就",
+    "ja": {
+      "kanji": "何でも我慢できるけど、家族のことだけは譲れない",
+      "ruby": "なんでもがまんできるけど、かぞくのことだけはゆずれない"
+    },
+    "en": "Willing to compromise on anything — except family"
+  },
+  "colorTheme": "#f3eee2",
+  "bio": {
+    "zh": [
+      "职场里谁都处得来的那种人，无论换到哪个团体、哪种语言环境，很快就能和大家打成一片，是天生的‘翻译者’和‘和事佬’。表情总是云淡风轻，眼睛里没有耀眼的光，只有一层安静的柔白光晕——像是那种‘不需要被看见也没关系’的光。",
+      "但只有一件事，TA从不将就：每年，无论多忙，都会飞回很远的巢里，陪伴年迈的母亲。被问‘你怎么什么都能忍’，TA总是笑笑带过：「没有啦，只是这样比较好而已」。行李箱上贴满了各地的贴纸，箱子里还别着一封从未寄出的信。"
+    ],
+    "ja": [
+      {
+        "kanji": "職場ではどんな集団に混ざっても、どんな環境でもすぐに馴染めるタイプ。生まれつきの「通訳者」であり「まとめ役」。表情はいつも飄々としていて、瞳には眩しい光はなく、ただ静かな柔らかい白い光がぼんやりと灯っている——「見られなくてもいい」とでも言うような光。",
+        "ruby": "しょくばではどんなしゅうだんにまざっても、どんなかんきょうでもすぐになじめるタイプ。うまれつきの「つうやくしゃ」であり「まとめやく」。ひょうじょうはいつもひょうひょうとしていて、ひとみにはまぶしいひかりはなく、ただしずかなやわらかいしろいひかりがぼんやりととぼっている——「みられなくてもいい」とでもいうようなひかり。"
+      },
+      {
+        "kanji": "でも一つだけ、絶対に譲らないことがある——毎年、どんなに忙しくても、遠くの巣まで飛んで帰り、年老いた母のそばにいること。「どうしてそんなに我慢できるの」と聞かれると、いつも笑って流す——「ううん、ただこの方がいいだけだよ」。スーツケースにはあちこちの土地のシールが貼られていて、side pocketには出したことのない一通の手紙が挟まっている。",
+        "ruby": "でもひとつだけ、ぜったいにゆずらないことがある——まいとし、どんなにいそがしくても、とおくのすまでとんでかえり、としおいたははのそばにいること。「どうしてそんなにがまんできるの」ときかれると、いつもわらってながす——「ううん、ただこのほうがいいだけだよ」。スーツケースにはあちこちのとちのシールがはられていて、サイドポケットにはだしたことのないいっつうのてがみがはさまっている。"
+      }
+    ],
+    "en": [
+      "The type who gets along with everyone at work — drop them in any group, any language, and they'll fit right in. A born translator and peacemaker. Always a little breezy, a little unbothered. There's no dazzling light in their eyes, just a soft, feather-quiet glow — the kind of light that doesn't need to be noticed.",
+      "But there's one thing they never compromise on: every year, no matter how busy, they fly all the way back to look after their aging mother. Asked how they put up with so much, they just laugh it off: \"Nah, it's just better this way.\" Their suitcase is covered in stickers from everywhere they've been, with one letter tucked in the side pocket that's never been sent."
+    ]
+  },
+  "catchphrase": {
+    "zh": "这样比较好而已",
+    "ja": {
+      "kanji": "この方がいいだけだよ",
+      "ruby": "このほうがいいだけだよ"
+    },
+    "en": "It's just better this way"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/kouchou/portrait.png",
+    "icon": "/images/characters/kouchou/icon.png",
+    "gallery": [
+      "/images/characters/kouchou/front.png",
+      "/images/characters/kouchou/side.png",
+      "/images/characters/kouchou/back.png"
+    ]
+  },
+  "appearsInStories": ["episode-01"]
+}

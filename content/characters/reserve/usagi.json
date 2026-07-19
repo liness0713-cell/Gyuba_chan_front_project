@@ -1,0 +1,59 @@
+{
+  "slug": "usagi",
+  "status": "reserve",
+  "displayOrder": 1,
+  "species": {
+    "zh": "拟人化Q版兔子",
+    "ja": "擬人化Qバージョンのうさぎ",
+    "en": "Chibi anthropomorphic rabbit"
+  },
+  "name": {
+    "zh": "兔酱",
+    "ja": { "kanji": "兎チャン", "ruby": "うさぎチャン" },
+    "en": "Usagi-chan"
+  },
+  "tagline": {
+    "zh": "已经做得很好了，却总觉得不够",
+    "ja": {
+      "kanji": "もう十分頑張っているのに、まだ足りない気がしてしまう",
+      "ruby": "もうじゅうぶんがんばっているのに、まだたりないきがしてしまう"
+    },
+    "en": "Already doing great, yet never quite convinced of it"
+  },
+  "colorTheme": "#F2D9DC",
+  "bio": {
+    "zh": [
+      "家族里动作最快、神经最紧绷的一位。耳朵永远竖得笔直，不停转动方向，像是随时警觉着不能漏接任何一点风吹草动。眼睛睁得很大，几乎不眨眼，眼周带着一点淡淡的暗沉——努力扯出得体的笑容，但眼神深处藏着紧张。",
+      "手里总攥着一份写得密密麻麻、涂改过很多次的待办清单，边角已经被捏皱。被夸'你已经做得很好了'，她会愣一下：「诶……真的吗？我是不是还有哪里漏掉了？」她其实已经做得很好，却总觉得不够；太害怕被落下，所以从不敢真正停下来喘口气。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で一番動きが速く、一番神経が張り詰めている存在。耳はいつもぴんと立っていて、絶えず方向を変えている——まるでどんな些細な変化も見逃さないよう、常に警戒しているかのように。目は大きく見開かれ、ほとんど瞬きをしない。目の下にはうっすらとした疲れの影があり、無理に愛想笑いを浮かべているけれど、瞳の奥には緊張が隠れている。",
+        "ruby": "かぞくのなかでいちばんうごきがはやく、いちばんしんけいがはりつめているそんざい。みみはいつもぴんとたっていて、たえずほうこうをかえている——まるでどんなささいなへんかもみのがさないよう、つねにけいかいしているかのように。めはおおきくみひらかれ、ほとんどまばたきをしない。めのしたにはうっすらとしたつかれのかげがあり、むりにあいそわらいをうかべているけれど、ひとみのおくにはきんちょうがかくれている。"
+      },
+      {
+        "kanji": "手にはいつも、びっしり書き込んで何度も書き直した、角がよれよれになったToDoリストを持っている。「もう十分よくやってるよ」と褒められると、少し戸惑って——「え……本当に？どこか見落としてないかな？」もう十分頑張っているのに、まだ足りない気がしてしまう。置いていかれるのが怖くて、本当の意味で一息つくことが、なかなかできない。",
+        "ruby": "てにはいつも、びっしりかきこんでなんどもかきなおした、かどがよれよれになったToDoリストをもっている。「もうじゅうぶんよくやってるよ」とほめられると、すこしとまどって——「え……ほんとうに？どこかみおとしてないかな？」もうじゅうぶんがんばっているのに、まだたりないきがしてしまう。おいていかれるのがこわくて、ほんとうのいみでひといきつくことが、なかなかできない。"
+      }
+    ],
+    "en": [
+      "The quickest, most keyed-up member of the family. Her ears stand perfectly upright, constantly swiveling — as if on permanent alert, afraid of missing the slightest shift in the wind. Eyes wide open, barely blinking, with faint shadows underneath — she forces a polite smile, but there's tension hiding behind it.",
+      "She always carries a heavily annotated, endlessly revised to-do list, its edges worn soft from being clutched too tight. Told \"you're already doing great,\" she pauses, uncertain: \"...really? Am I missing something?\" She really is doing well — she just can't quite believe it. Too afraid of being left behind to ever really let herself rest."
+    ]
+  },
+  "catchphrase": {
+    "zh": "诶……真的吗？我是不是还有哪里漏掉了？",
+    "ja": {
+      "kanji": "え……本当に？どこか見落としてないかな？",
+      "ruby": "え……ほんとうに？どこかみおとしてないかな？"
+    },
+    "en": "...really? Am I missing something?"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/usagi/portrait.png",
+    "icon": "/images/characters/usagi/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

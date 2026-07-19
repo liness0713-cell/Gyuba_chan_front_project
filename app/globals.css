@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+:root {
+  --background: #fff9f0;
+  --foreground: #4a3f35;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* 假名开关：body.no-furigana 时隐藏所有 <rt> 注音（见 FuriganaToggle 组件） */
+body.no-furigana rt {
+  display: none;
+}
+
+ruby rt {
+  font-size: 0.6em;
+  user-select: none;
+}
+
+/*
+ * 故事正文图文混排图片：默认块级、宽度 100% 撑满文字块父容器，
+ * 高度按图片原始比例自适应。以后如需要其他排版花样（跨栏、圆角变体等），
+ * 只在这里扩展样式即可，不需要改动内容数据或组件代码。
+ */
+.story-inline-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}

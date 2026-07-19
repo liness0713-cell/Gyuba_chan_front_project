@@ -1,0 +1,63 @@
+{
+  "slug": "kuroneko",
+  "status": "official",
+  "displayOrder": 3,
+  "species": {
+    "zh": "拟人化Q版黑猫",
+    "ja": "擬人化Qバージョンの黒猫",
+    "en": "Chibi anthropomorphic black cat"
+  },
+  "name": {
+    "zh": "黑猫酱",
+    "ja": { "kanji": "黒猫チャン", "ruby": "くろねこチャン" },
+    "en": "Kuroneko-chan"
+  },
+  "tagline": {
+    "zh": "安静地看着大家，也一样认真地活着",
+    "ja": {
+      "kanji": "静かにみんなを見つめながら、自分も同じように真剣に生きている",
+      "ruby": "しずかにみんなをみつめながら、じぶんもおなじようにしんけんにいきている"
+    },
+    "en": "Quietly watching everyone else, while living just as earnestly"
+  },
+  "colorTheme": "#D9D3E0",
+  "bio": {
+    "zh": [
+      "话不多，但一开口常常一语中的。脖子上挂着一台旧相机，包里揣着一本边角卷起、写满字迹的笔记本——习惯把身边人没留意到的小细节，悄悄记下来。眼睛里没有星星，只有一层安静的镜面微光，像是习惯透过镜头看世界的人特有的眼神。",
+      "但TA不是站在外面看戏的旁观者——一样要挤电车上班，一样要还房贷、考证书、为明天发愁，只是恰好，也习惯把别人的坚持和疲惫，一点点写进本子里。被问‘你怎么什么都要记下来’，TA会说：「因为……说不定，这些普通的日子，连着连着，会变成什么很重要的东西」。"
+    ],
+    "ja": [
+      {
+        "kanji": "口数は少ないけれど、話すと的を射ることが多い。首には古いカメラをかけていて、鞄の中には角が丸まった、びっしり書き込まれたノートを一冊忍ばせている——まわりの人が気づかない小さなことを、そっと書き留めるのが習慣になっている。瞳には星はなく、ただ静かな鏡面のような淡い光があるだけ——レンズ越しに世界を見ることに慣れた人特有の眼差し。",
+        "ruby": "くちかずはすくないけれど、はなすとまとをいることがおおい。くびにはふるいカメラをかけていて、かばんのなかにはかどがまるまった、びっしりかきこまれたノートをいっさつしのばせている——まわりのひとがきづかないちいさなことを、そっとかきとめるのがしゅうかんになっている。ひとみにはほしはなく、ただしずかなきょうめんのようなあわいひかりがあるだけ——レンズごしにせかいをみることになれたひととくゆうのまなざし。"
+      },
+      {
+        "kanji": "でも外から眺めているだけの人ではない——TAも同じように満員電車で通勤し、住宅ローンを返し、資格試験に追われ、明日のことで悩んでいる。ただ、たまたま、周りの人の頑張りや疲れを、少しずつノートに書き留める癖がついているだけ。「どうして何でも書き留めるの」と聞かれると、TAはこう答える——「だって……この何でもない毎日が、積み重なっていくと、いつか何か大切なものになるかもしれないから」。",
+        "ruby": "でもそとからながめているだけのひとではない——TAもおなじようにまんいんでんしゃでつうきんし、じゅうたくローンをかえし、しかくしけんにおわれ、あしたのことでなやんでいる。ただ、たまたま、まわりのひとのがんばりやつかれを、すこしずつノートにかきとめるくせがついているだけ。「どうしてなんでもかきとめるの」ときかれると、TAはこうこたえる——「だって……このなんでもないまいにちが、つみかさなっていくと、いつかなにかたいせつなものになるかもしれないから」。"
+      }
+    ],
+    "en": [
+      "Doesn't talk much, but when TA does, it usually lands. An old camera hangs around TA's neck, and a dog-eared notebook packed with handwriting sits in the bag — the habit of quietly noting the small things everyone else overlooks. No stars in those eyes, just a faint, mirror-like glow — the look of someone used to seeing the world through a lens.",
+      "But TA isn't watching from the sidelines — riding the same packed trains, paying off the same mortgage, cramming for the same certifications, worrying about the same tomorrow. It just happens that TA's also in the habit of writing down everyone else's quiet persistence and exhaustion. Asked why TA writes everything down, the answer is: \"Because... maybe all these ordinary days, added up, turn into something that actually matters.\""
+    ]
+  },
+  "catchphrase": {
+    "zh": "说不定，这些普通的日子，连着连着，会变成什么很重要的东西",
+    "ja": {
+      "kanji": "この何でもない毎日が、積み重なっていくと、いつか何か大切なものになるかもしれない",
+      "ruby": "このなんでもないまいにちが、つみかさなっていくと、いつかなにかたいせつなものになるかもしれない"
+    },
+    "en": "Maybe these ordinary days, added up, turn into something that matters"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/kuroneko/portrait.png",
+    "icon": "/images/characters/kuroneko/icon.png",
+    "gallery": [
+      "/images/characters/kuroneko/front.png",
+      "/images/characters/kuroneko/side.png",
+      "/images/characters/kuroneko/back.png"
+    ]
+  },
+  "appearsInStories": ["episode-04"]
+}

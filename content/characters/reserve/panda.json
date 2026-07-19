@@ -1,0 +1,59 @@
+{
+  "slug": "panda",
+  "status": "reserve",
+  "displayOrder": 6,
+  "species": {
+    "zh": "拟人化Q版大熊猫",
+    "ja": "擬人化Qバージョンのパンダ",
+    "en": "Chibi anthropomorphic panda"
+  },
+  "name": {
+    "zh": "熊猫酱",
+    "ja": { "kanji": "パンダチャン", "ruby": "パンダチャン" },
+    "en": "Panda-chan"
+  },
+  "tagline": {
+    "zh": "把'累'活成了别人的定心丸",
+    "ja": {
+      "kanji": "「疲れ」を、みんなの安心材料に変えてしまった",
+      "ruby": "「つかれ」を、みんなのあんしんざいりょうにかえてしまった"
+    },
+    "en": "Turned exhaustion into everyone else's peace of mind"
+  },
+  "colorTheme": "#E4E4E4",
+  "bio": {
+    "zh": [
+      "团队里最资深的那位，眼周的黑眼圈比谁都浓，边缘还带着一点晕开的疲惫感——但脸上永远挂着标准的营业假笑，弧度固定，几乎成了职业习惯。眼睛没有星星也没有柔光，睁得比一般疲惫状态更用力——不是无神地耷拉着，而是'努力撑着不让人看出来'。",
+      "真正的疲惫，都是在会议结束、灯光暗下来之后才开始的，但没人看得见。手边一杯永远续不满的黑咖啡，怀里一份翻到一半、写满标注的会议资料。偶尔一只爪子撑着下巴，那是TA维持微笑最耗力气的时候。"
+    ],
+    "ja": [
+      {
+        "kanji": "チーム内で一番のベテラン。目の下のクマは誰よりも濃く、縁がにじんだような疲労感がある——でも顔にはいつも決まった弧度の営業スマイルが張り付いていて、もはや職業病のようになっている。瞳には星も柔らかな光もなく、普通の疲れた状態よりもむしろ大きく見開かれている——覇気がなくうなだれているのではなく、「気づかれないように、必死に持ちこたえている」目つき。",
+        "ruby": "チームないでいちばんのベテラン。めのしたのクマはだれよりもこく、ふちがにじんだようなひろうかんがある——でもかおにはいつもきまったこどのえいぎょうスマイルがはりついていて、もはやしょくぎょうびょうのようになっている。ひとみにはほしもやわらかなひかりもなく、ふつうのつかれたじょうたいよりもむしろおおきくみひらかれている——はきがなくうなだれているのではなく、「きづかれないように、ひっしにもちこたえている」めつき。"
+      },
+      {
+        "kanji": "本当の疲れは、会議が終わって照明が落ちてから初めて始まるけれど、誰にも見えない。手元にはいつも飲み干せない黒コーヒー、腕には途中まで開いた、書き込みだらけの会議資料。時々、片方の手のひらで顎を支えている——それは、TAが笑顔を保つのに一番力を使っている瞬間。",
+        "ruby": "ほんとうのつかれは、かいぎがおわってしょうめいがおちてからはじめてはじまるけれど、だれにもみえない。てもとにはいつものみほせないくろコーヒー、うでにはとちゅうまでひらいた、かきこみだらけのかいぎしりょう。ときどき、かたほうのてのひらであごをささえている——それは、TAがえがおをたもつのにいちばんちからをつかっているしゅんかん。"
+      }
+    ],
+    "en": [
+      "The most senior one on the team — dark circles deeper than anyone else's, faintly smudged with exhaustion — but always wearing that standard, fixed-angle professional smile, worn almost like an occupational habit. No stars in those eyes, no soft glow either, and the eyes are opened wider than an ordinary tired look — not drooping and vacant, but \"straining hard not to let it show.\"",
+      "The real exhaustion only starts after the meeting ends and the lights go down, but no one ever sees that part. Nearby: a cup of black coffee that never quite empties, and a meeting folder half-open and covered in notes. Every so often, one paw props up TA's chin — the tell for the moment it takes the most effort to keep that smile on."
+    ]
+  },
+  "catchphrase": {
+    "zh": "没事没事，我还撑得住",
+    "ja": {
+      "kanji": "大丈夫大丈夫、まだ持ちこたえられるから",
+      "ruby": "だいじょうぶだいじょうぶ、まだもちこたえられるから"
+    },
+    "en": "It's fine, it's fine — I can still hold it together"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/panda/portrait.png",
+    "icon": "/images/characters/panda/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

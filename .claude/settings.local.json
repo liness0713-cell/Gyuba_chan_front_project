@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npx --yes create-next-app@latest --help)",
+      "Read(//Users/ziqiaotan/Documents/**)",
+      "Bash(npx --yes create-next-app@latest gyuuba-chan-site --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm --disable-git)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:4173/zh/characters/gyuuba/)",
+      "Bash(curl -s http://localhost:4173/ja/characters/gyuuba/)",
+      "Bash(curl -s http://localhost:4173/ja/stories/episode-01/)",
+      "Bash(curl -s http://localhost:4173/zh/characters/)",
+      "Bash(curl -s http://localhost:4173/_next/static/chunks/41htldxnt0g62.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:4173/zh/characters/not-a-real-slug/)",
+      "Bash(curl -s http://localhost:4173/zh/)",
+      "Bash(kill %1)",
+      "Bash(pkill -f \"serve out\")",
+      "Bash(npx tsc *)",
+      "Bash(python3 -c ' *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npx eslint *)",
+      "Bash(grep *)"
+    ]
+  }
+}

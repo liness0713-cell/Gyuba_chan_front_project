@@ -1,0 +1,63 @@
+{
+  "slug": "hinata",
+  "status": "official",
+  "displayOrder": 4,
+  "species": {
+    "zh": "拟人化Q版柴犬",
+    "ja": "擬人化Qバージョンの柴犬",
+    "en": "Chibi anthropomorphic Shiba Inu"
+  },
+  "name": {
+    "zh": "阳向酱",
+    "ja": { "kanji": "陽向チャン", "ruby": "ひなたチャン" },
+    "en": "Hinata-chan"
+  },
+  "tagline": {
+    "zh": "总是先想到别人，却很少让别人先想到自己",
+    "ja": {
+      "kanji": "いつも人のことを先に考えるけど、自分を気にかけてもらうのは苦手",
+      "ruby": "いつもひとのことをさきにかんがえるけど、じぶんをきにかけてもらうのはにがて"
+    },
+    "en": "Always thinking of others first, rarely letting anyone think of her"
+  },
+  "colorTheme": "#FCE3B0",
+  "bio": {
+    "zh": [
+      "柴犬特有的眯眼微笑，几乎从没见过她皱眉。谁昨天加班到几点，谁最近气色不太好，她都悄悄记在心里，自己的疲惫却总是‘忘了说’。脖子上挂着一枚小铃铛，走路时会发出很轻的叮当声——像是在说‘我来了，但不会打扰你’。",
+      "手边总是备着一壶温着的茶，在别人最累的时候，不多问什么，只是把热茶放下，说一句「辛苦了」。被问起’你怎么总是先关心别人‘，她会愣一下，笑着说：「因为……如果我不问，可能就没人问了啊」。"
+    ],
+    "ja": [
+      {
+        "kanji": "柴犬らしい、目を細めた優しい笑顔。眉をひそめているところを見たことがない。誰が昨日何時まで残業していたか、誰の顔色が最近よくないか、そっと心に留めているけれど、自分の疲れはいつも「言い忘れて」しまう。首には小さな鈴をかけていて、歩くたびにかすかな音を立てる——まるで「来たよ、でも邪魔はしないよ」と言っているみたいに。",
+        "ruby": "しばいぬらしい、めをほそめたやさしいえがお。まゆをひそめているところをみたことがない。だれがきのうなんじまでざんぎょうしていたか、だれのかおいろがさいきんよくないか、そっとこころにとめているけれど、じぶんのつかれはいつも「いいわすれて」しまう。くびにはちいさなすずをかけていて、あるくたびにかすかなおとをたてる——まるで「きたよ、でもじゃまはしないよ」といっているみたいに。"
+      },
+      {
+        "kanji": "手元にはいつも温めたお茶を用意していて、誰かが一番疲れている時に、多くを聞かず、そっと熱いお茶を置いて「お疲れ様」と一言だけ言う。「どうしていつも人のことばかり気にするの」と聞かれると、少し驚いた顔をしてから、笑ってこう答える——「だって……私が聞かなかったら、誰も聞いてあげないかもしれないから」。",
+        "ruby": "てもとにはいつもあたためたおちゃをようしていて、だれかがいちばんつかれているときに、おおくをきかず、そっとあついおちゃをおいて「おつかれさま」とひとことだけいう。「どうしていつもひとのことばかりきにするの」ときかれると、すこしおどろいたかおをしてから、わらってこうこたえる——「だって……わたしがきかなかったら、だれもきいてあげないかもしれないから」。"
+      }
+    ],
+    "en": [
+      "A gentle, squinting Shiba Inu smile — no one's ever seen her frown. She quietly notices who stayed late last night, who's been looking tired lately, but her own exhaustion always seems to slip her mind. A small bell hangs around her neck, giving a faint chime with every step, as if to say, \"I'm here, but I won't get in your way.\"",
+      "She always keeps a pot of tea warm nearby, and when someone's had the hardest day, she doesn't ask much — she just sets down a hot cup and says, \"You've done well.\" Asked why she always thinks of others first, she pauses, then smiles: \"Because... if I don't ask, maybe no one will.\""
+    ]
+  },
+  "catchphrase": {
+    "zh": "回来啦，辛苦了",
+    "ja": {
+      "kanji": "おかえり、お疲れ様",
+      "ruby": "おかえり、おつかれさま"
+    },
+    "en": "Welcome back — you've done well today"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/hinata/portrait.png",
+    "icon": "/images/characters/hinata/icon.png",
+    "gallery": [
+      "/images/characters/hinata/front.png",
+      "/images/characters/hinata/side.png",
+      "/images/characters/hinata/back.png"
+    ]
+  },
+  "appearsInStories": []
+}

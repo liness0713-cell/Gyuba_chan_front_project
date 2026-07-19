@@ -1,0 +1,72 @@
+{
+  "slug": "gyuuba",
+  "status": "official",
+  "displayOrder": 1,
+  "species": {
+    "zh": "拟人化Q版牛",
+    "ja": "擬人化Qバージョンの牛",
+    "en": "Chibi anthropomorphic cow"
+  },
+  "name": {
+    "zh": "牛马酱",
+    "ja": { "kanji": "牛馬チャン", "ruby": "ぎゅうばチャン" },
+    "en": "Gyūba-chan"
+  },
+  "tagline": {
+    "zh": "表面疲惫，内核理想主义",
+    "ja": {
+      "kanji": "表面は疲れているけど、芯は理想主義",
+      "ruby": "ひょうめんはつかれているけど、しんはりそうしゅぎ"
+    },
+    "en": "Weary on the outside, an idealist at heart"
+  },
+  "colorTheme": "#F6DCB2",
+  "bio": {
+    "zh": [
+      "看起来永远很累，眼睛下面挂着两个淡淡的黑眼圈，衬衫领口总是有点皱——但只要认真做事的瞬间来临，眼里那两颗小星星就会悄悄亮起来。TA嘴上说着「社畜而已，别抱太大期待」，心底却始终相信，认真活着这件事本身就有意义。",
+      "曾经也是像雏酱一样，揣着一腔热血闯进职场的新人。被现实磨过、被裁过、简历投出去石沉大海过，却奇怪地没有真的变得冷漠——只是把那份理想主义，藏得更深了一点，变成了现在这副「表面疲惫」的样子。"
+    ],
+    "ja": [
+      {
+        "kanji": "いつも疲れているように見えて、目の下にはうっすらとクマが浮かんでいる。シャツの襟も、いつも少し皺だらけ——でも、何かに本気で向き合う瞬間だけ、瞳の奥の小さな星が、そっと光る。「社畜だから、期待しないでよ」なんて口では言いながら、心の底ではずっと、丁寧に生きること自体に意味があると信じている。",
+        "ruby": "いつもつかれているようにみえて、めのしたにはうっすらとクマがうかんでいる。シャツのえりも、いつもすこししわだらけ——でも、なにかにほんきにむきあうしゅんかんだけ、ひとみのおくのちいさなほしが、そっとひかる。「しゃちくだから、きたいしないでよ」なんてくちではいいながら、こころのそこではずっと、ていねいにいきることじたいにいみがあるとしんじている。"
+      },
+      {
+        "kanji": "かつては雛チャンのように、胸いっぱいの熱意を抱えて職場に飛び込んだ新人だった。現実にすり減らされ、リストラされ、履歴書を送っても返事が来ない日々を過ごしてきたけれど、不思議と本当の意味で冷めきることはなかった——ただ、あの理想主義を少しだけ深くしまい込んで、今の「表面は疲れている」姿になっただけ。",
+        "ruby": "かつてはひよこチャンのように、むねいっぱいのねついをかかえてしょくばにとびこんだしんじんだった。げんじつにすりへらされ、リストラされ、りれきしょをおくってもへんじがこないひびをすごしてきたけれど、ふしぎとほんとうのいみでさめきることはなかった——ただ、あのりそうしゅぎをすこしだけふかくしまいこんで、いまの「ひょうめんはつかれている」すがたになっただけ。"
+      }
+    ],
+    "en": [
+      "Always looks exhausted, with faint shadows under the eyes and a shirt collar that's never quite pressed — but the moment something matters, two tiny stars quietly light up behind those eyes. \"I'm just a corporate drone, don't expect much,\" TA says out loud, while quietly believing, deep down, that living carefully still means something.",
+      "Once a wide-eyed newcomer just like Hiyoko-chan, charging into the workplace full of hope. Worn down by reality, laid off once, and left to watch résumés disappear into silence — and yet, somehow, never truly turned cynical. The idealism just got tucked a little deeper, becoming the \"weary on the outside\" self TA is today."
+    ]
+  },
+  "catchphrase": {
+    "zh": "今天也要加油鸭",
+    "ja": {
+      "kanji": "今日も一日頑張るぞい",
+      "ruby": "きょうもいちにちがんばるぞい"
+    },
+    "en": "Gonna do my best today too"
+  },
+  "relations": [
+    {
+      "targetSlug": "hiyoko",
+      "label": {
+        "zh": "她的过去式",
+        "ja": { "kanji": "彼女の過去", "ruby": "かのじょのかこ" },
+        "en": "Her past self"
+      }
+    }
+  ],
+  "images": {
+    "portrait": "/images/characters/gyuuba/portrait.png",
+    "icon": "/images/characters/gyuuba/icon.png",
+    "gallery": [
+      "/images/characters/gyuuba/front.png",
+      "/images/characters/gyuuba/side.png",
+      "/images/characters/gyuuba/back.png"
+    ]
+  },
+  "appearsInStories": ["episode-01", "episode-02", "episode-03", "episode-04"]
+}

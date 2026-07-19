@@ -1,0 +1,59 @@
+{
+  "slug": "namakemono",
+  "status": "reserve",
+  "displayOrder": 7,
+  "species": {
+    "zh": "拟人化Q版树懒",
+    "ja": "擬人化Qバージョンのナマケモノ",
+    "en": "Chibi anthropomorphic sloth"
+  },
+  "name": {
+    "zh": "树懒酱",
+    "ja": { "kanji": "ナマケモノチャン", "ruby": "ナマケモノチャン" },
+    "en": "Namakemono-chan"
+  },
+  "tagline": {
+    "zh": "唯一真的懂得，什么时候该下班回家",
+    "ja": {
+      "kanji": "いつ仕事を終えて帰るべきか、本当に分かっている唯一の存在",
+      "ruby": "いつしごとをおえてかえるべきか、ほんとうにわかっているゆいいつのそんざい"
+    },
+    "en": "The only one who genuinely knows when to clock out"
+  },
+  "colorTheme": "#DCD3C3",
+  "bio": {
+    "zh": [
+      "家族里唯一一个不紧绷的存在——毛发松松散散地耷拉着，眼神常年半闭，没有黑眼圈，也没有星星或光晕，就是很自然地、毫无压力地待着。挂在树枝或栏杆上，手边放着一杯没喝完却已经安静放下的凉茶。",
+      "别人以为TA是'懒'，其实TA只是家族里唯一真正学会了'到点就走'的人——不是不努力，而是知道什么时候该停。极少数情境下，TA半闭的眼睛会忽然睁大，露出一点清亮的天蓝色光——那种瞬间，TA说出的话总是四两拨千斤。大家都羡慕TA，却没人能真的活成TA这样。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で唯一、緊張していない存在——毛並みはだらんとして自然に垂れ下がり、目はいつも半分閉じていて、目の下のクマもなければ、星や光の輝きもない。ただ自然体で、何のプレッシャーもなくそこにいる。木の枝や手すりにもたれかかり、手元には飲みかけのまま静かに置かれた冷たいお茶がある。",
+        "ruby": "かぞくのなかでゆいいつ、きんちょうしていないそんざい——けなみはだらんとしてしぜんにたれさがり、めはいつもはんぶんとじていて、めのしたのクマもなければ、ほしやひかりのかがやきもない。ただしぜんたいで、なんのプレッシャーもなくそこにいる。きのえだやてすりにもたれかかり、てもとにはのみかけのまましずかにおかれたつめたいおちゃがある。"
+      },
+      {
+        "kanji": "みんなはTAのことを「怠け者」だと思っているけれど、実はTAは家族の中で唯一「潮時をわきまえている」人。頑張らないのではなく、いつ止まるべきかを知っているだけ。ごくまれに、半分閉じた目がふっと大きく開き、澄んだ空色の光が一瞬だけ現れる——そんな瞬間、TAの一言はいつも的を射ている。みんなTAを羨ましがるけれど、誰もTAのようには生きられない。",
+        "ruby": "みんなはTAのことを「なまけもの」だとおもっているけれど、じつはTAはかぞくのなかでゆいいつ「しおどきをわきまえている」ひと。がんばらないのではなく、いつとまるべきかをしっているだけ。ごくまれに、はんぶんとじためがふっとおおきくひらき、すんだそらいろのひかりがいっしゅんだけあらわれる——そんなしゅんかん、TAのひとことはいつもまとをいている。みんなTAをうらやましがるけれど、だれもTAのようにはいきられない。"
+      }
+    ],
+    "en": [
+      "The only one in the family who isn't wound tight — fur hanging loose and easy, eyes perpetually half-closed, no dark circles, no stars, no glow. Just there, unbothered, no pressure at all. Draped over a branch or a railing, with a half-finished cup of iced tea set down calmly beside them.",
+      "Everyone assumes TA is just lazy, but TA is actually the only one in the family who's genuinely learned when to call it a day. Not a lack of effort — just knowing when to stop. On rare occasions, those half-closed eyes suddenly open wide, revealing a clear sky-blue glow for just a moment — and whatever TA says in that moment always lands perfectly. Everyone envies TA. No one can actually live like TA does."
+    ]
+  },
+  "catchphrase": {
+    "zh": "该走的时候，就走了呀",
+    "ja": {
+      "kanji": "帰る時間になったら、帰るだけだよ",
+      "ruby": "かえるじかんになったら、かえるだけだよ"
+    },
+    "en": "When it's time to go, you just... go"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/namakemono/portrait.png",
+    "icon": "/images/characters/namakemono/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

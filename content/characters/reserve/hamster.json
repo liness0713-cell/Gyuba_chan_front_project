@@ -1,0 +1,59 @@
+{
+  "slug": "hamster",
+  "status": "reserve",
+  "displayOrder": 4,
+  "species": {
+    "zh": "拟人化Q版仓鼠",
+    "ja": "擬人化Qバージョンのハムスター",
+    "en": "Chibi anthropomorphic hamster"
+  },
+  "name": {
+    "zh": "仓鼠酱",
+    "ja": { "kanji": "ハムスターチャン", "ruby": "ハムスターチャン" },
+    "en": "Hamster-chan"
+  },
+  "tagline": {
+    "zh": "跑得很用力，却不敢问自己在往哪去",
+    "ja": {
+      "kanji": "一生懸命走っているけど、どこに向かっているのか自分でも分からない",
+      "ruby": "いっしょうけんめいはしっているけど、どこにむかっているのかじぶんでもわからない"
+    },
+    "en": "Running as hard as she can, too afraid to ask where it's going"
+  },
+  "colorTheme": "#F5E6C8",
+  "bio": {
+    "zh": [
+      "家族里体型最圆、动作最忙碌的一位——两颊永远鼓鼓的，塞满了处理不完的事，随身的手提袋也总是满得快拉不上拉链。眼睛里没有星星，只有一圈细小的螺旋纹，像是转晕了却还在转。",
+      "什么忙都想帮，结果常常自己先累垮。被问‘你歇一下不行吗’，她会愣一下，说：「诶……可是一停下来，感觉自己好像就要被落下了」。她不是不够努力，而是太努力了——努力到忘了问一句，这样跑，究竟是要去哪里。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で一番丸くて、一番忙しなく動いているキャラクター——両頬はいつもぱんぱんに膨らんでいて、片付けきれない用事が詰まっている。手提げ袋もいつも今にもチャックが閉まらないほど満杯。瞳には星はなく、ただ小さな渦巻き模様があるだけ——目が回っているのに、それでも走り続けている。",
+        "ruby": "かぞくのなかでいちばんまるくて、いちばんいそがしなくうごいているキャラクター——りょうほおはいつもぱんぱんにふくらんでいて、かたづけきれないようじがつまっている。てさげぶくろもいつもいまにもチャックがしまらないほどまんぱい。ひとみにはほしはなく、ただちいさなうずまきもようがあるだけ——めがまわっているのに、それでもはしりつづけている。"
+      },
+      {
+        "kanji": "どんな用事も引き受けようとして、結局自分が先にへとへとになる。「休んでもいいんじゃない」と聞かれると、少し戸惑ってからこう言う——「え……でも、立ち止まったら、自分だけ置いていかれる気がして」。努力が足りないわけじゃない。努力しすぎて、この走りがどこに向かっているのか、問うことすら忘れてしまっているだけ。",
+        "ruby": "どんなようじもひきうけようとして、けっきょくじぶんがさきにへとへとになる。「やすんでもいいんじゃない」ときかれると、すこしとまどってからこういう——「え……でも、たちどまったら、じぶんだけおいていかれるきがして」。どりょくがたりないわけじゃない。どりょくしすぎて、このはしりがどこにむかっているのか、とうこと すらわすれてしまっているだけ。"
+      }
+    ],
+    "en": [
+      "The roundest, busiest member of the family — cheeks always puffed full of things she hasn't gotten to yet, her tote bag perpetually one zip away from bursting. No stars in her eyes, just a faint spiral — dizzy, but still running.",
+      "She tries to help with everything, and usually wears herself out first. Asked \"can't you just take a break?\", she pauses, then says: \"...but if I stop, I feel like I'll get left behind.\" It's not that she isn't trying hard enough — she's trying so hard she's forgotten to ask where all this running is actually headed."
+    ]
+  },
+  "catchphrase": {
+    "zh": "可是一停下来，感觉自己好像就要被落下了",
+    "ja": {
+      "kanji": "でも、立ち止まったら、自分だけ置いていかれる気がして",
+      "ruby": "でも、たちどまったら、じぶんだけおいていかれるきがして"
+    },
+    "en": "But if I stop, I feel like I'll get left behind"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/hamster/portrait.png",
+    "icon": "/images/characters/hamster/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

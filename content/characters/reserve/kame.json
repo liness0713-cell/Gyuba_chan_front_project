@@ -1,0 +1,59 @@
+{
+  "slug": "kame",
+  "status": "reserve",
+  "displayOrder": 2,
+  "species": {
+    "zh": "拟人化Q版乌龟",
+    "ja": "擬人化Qバージョンの亀",
+    "en": "Chibi anthropomorphic turtle"
+  },
+  "name": {
+    "zh": "龟酱",
+    "ja": { "kanji": "亀チャン", "ruby": "かめチャン" },
+    "en": "Kame-chan"
+  },
+  "tagline": {
+    "zh": "走得最慢，却什么都记得清清楚楚",
+    "ja": {
+      "kanji": "一番ゆっくり歩いているけど、何もかもよく覚えている",
+      "ruby": "いちばんゆっくりあるいているけど、なにもかもよくおぼえている"
+    },
+    "en": "Walks the slowest, but forgets nothing"
+  },
+  "colorTheme": "#D7E4D3",
+  "bio": {
+    "zh": [
+      "家族里唯一‘慢’下来的一位——快要退休的前辈，走得很慢，却从不迟到，因为总是提前很久就出发了。深墨绿的甲壳带着岁月磨出的包浆，眼神清亮，却不含一丝星光或光晕，只有一种‘看透了但依然温和’的沉稳。",
+      "话不多，但一开口常常一句话就让人豁然开朗。年轻同事问他‘您怎么什么都不着急’，他只是笑笑：「因为……年轻时候该急的，我都急过了呀」。背着一个旧木箱，装满了老照片和旧物件，偶尔翻一翻，却很少主动拿给别人看。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で唯一「ゆっくり」した存在——もうすぐ定年を迎える先輩で、歩みは遅いけれど、いつも早めに出発しているから遅刻したことがない。深い墨緑色の甲羅には歳月が刻んだ艶があり、瞳は澄んでいるけれど、星や光の輝きは一切ない——「見尽くしたけれど、それでも穏やか」という落ち着きだけがある。",
+        "ruby": "かぞくのなかでゆいいつ「ゆっくり」したそんざい——もうすぐていねんをむかえるせんぱいで、あゆみはおそいけれど、いつもはやめにしゅっぱつしているからちこくしたことがない。ふかいすみみどりいろのこうらにはさいげつがきざんだつやがあり、ひとみはすんでいるけれど、ほしやひかりのかがやきはいっさいない——「みつくしたけれど、それでもおだやか」というおちつきだけがある。"
+      },
+      {
+        "kanji": "口数は少ないけれど、話すとたいてい目からうろこが落ちる。若い同僚に「どうしてそんなに焦らないんですか」と聞かれると、ただ笑ってこう答える——「だって……若い頃に焦るべきことは、もう全部焦ったからね」。古びた木箱を背負っていて、中には古い写真や思い出の品がぎっしり詰まっているけれど、たまに自分で開いて見るだけで、あまり人には見せない。",
+        "ruby": "くちかずはすくないけれど、はなすとたいていめからうろこがおちる。わかいどうりょうに「どうしてそんなにあせらないんですか」ときかれると、ただわらってこうこたえる——「だって……わかいころにあせるべきことは、もうぜんぶあせったからね」。ふるびたきばこをせおっていて、なかにはふるいしゃしんやおもいでのしながぎっしりつまっているけれど、たまにじぶんでひらいてみるだけで、あまりひとにはみせない。"
+      }
+    ],
+    "en": [
+      "The only one in the family who's slowed down — a veteran nearing retirement, moving slowly but never late, because he always leaves early. His deep forest-green shell carries the sheen of years, and his eyes are clear but hold no starlight or glow — just the calm of someone who's seen it all and still stays gentle.",
+      "A man of few words, but when he speaks, things suddenly make sense. Asked by younger colleagues why he never seems to rush, he just smiles: \"Because... whatever I needed to rush for, I already rushed for it, back when I was young.\" He carries an old wooden box full of photographs and keepsakes, and occasionally opens it just for himself — rarely for anyone else."
+    ]
+  },
+  "catchphrase": {
+    "zh": "年轻时候该急的，我都急过了呀",
+    "ja": {
+      "kanji": "若い頃に焦るべきことは、もう全部焦ったからね",
+      "ruby": "わかいころにあせるべきことは、もうぜんぶあせったからね"
+    },
+    "en": "Whatever I needed to rush for, I already rushed for it, back when I was young"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/kame/portrait.png",
+    "icon": "/images/characters/kame/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}

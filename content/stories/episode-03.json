@@ -1,0 +1,108 @@
+{
+  "slug": "episode-03",
+  "episodeNumber": 3,
+  "series": {
+    "zh": "日常篇",
+    "ja": { "kanji": "日常編", "ruby": "にちじょうへん" },
+    "en": "Slice of Life"
+  },
+  "title": {
+    "zh": "上野公园的棒球训练",
+    "ja": {
+      "kanji": "上野公園の野球練習",
+      "ruby": "うえのこうえんのやきゅうれんしゅう"
+    },
+    "en": "Baseball Practice at Ueno Park"
+  },
+  "publishedDate": "2026-07-12",
+  "summary": {
+    "zh": "在正午的烈日下认真挥棒的年轻人，让牛马酱和第一次登场的黑猫酱，都安静了下来。",
+    "ja": {
+      "kanji": "真昼の強い日差しの下で真剣にバットを振る若者たちを見て、牛馬チャンと、初登場の黒猫チャンは、しばし静かになった。",
+      "ruby": "まひるのつよいひざしのしたでしんけんにバットをふるわかものたちをみて、ぎゅうばチャンと、はつとうじょうのくろねこチャンは、しばししずかになった。"
+    },
+    "en": "Watching young players swing bats seriously under the midday sun, Gyuba-chan and the newly debuting Kuroneko-chan both fall quiet for a moment."
+  },
+  "coverImage": "/images/stories/episode-03/cover.png",
+  "featuredCharacters": ["gyuuba", "kuroneko"],
+  "content": {
+    "zh": [
+      "难得的周末，牛马酱约了黑猫酱在上野公园见面。",
+      "太阳很大，大到能听见蝉在拼命地叫。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-01.png", "alt": "1" },
+      "约定的时间还没到，牛马酱就在树荫底下等着，顺手往球场那边看了一眼——就这一眼，忘了挪开。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-02.png", "alt": "2" },
+      "球场上没有观众，没有直播镜头，只有几个穿着球衣的年轻人，在没有一丝云的正午阳光下，一遍一遍地挥棒、接球、跑垒。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-03.png", "alt": "3" },
+      "汗水把球衣浸得看不出原来的颜色，有人被晒得满脸通红，还是稳稳地站上打击位置，眼睛盯着投手，一次都没眨。",
+      
+      "牛马酱忽然想:这个世界变化得这么快，AI都能写小说、画画、算账了，这些孩子练的这些——挥棒的角度、接球的手感、跑垒的步伐——真的还有用吗？",
+      "可是他们好像根本没空想这个问题。",
+      "球被打出去的那一声脆响，和之前的一千次、一万次，听起来没什么不同。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-04.png", "alt": "4" },
+      "黑猫酱不知道什么时候站到了他旁边，脖子上挂着相机，却没有举起来拍。它也在看着球场，看了很久。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-05.png", "alt": "5" },
+      "牛马酱问它:「你说，他们练这些，还有用吗？」",
+      "黑猫酱看了一会儿球场，才慢慢开口:「今天能不能变强，和世界会不会变，好像是两件事吧。」",
+      { "type": "image", "src": "/images/stories/episode-03/scene-06.png", "alt": "6" },
+      "牛马酱没说话，眼神却轻轻亮了一下，微微点了点头。",
+      "球场上，又传来一声挥棒的闷响，紧接着，是年轻人们互相喊的、听不清内容，却很有力气的加油声。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-07.png", "alt": "7" },
+      "今日も一日がんばるぞい。",
+      "不是因为知道会赢。",
+      "是因为，站在这块场地上的时候，只有「现在这一球」，值得全部去认真。"
+    ],
+    "ja": [
+      "[久しぶり:ひさしぶり]の週末、[牛馬:ぎゅうば]チャンは[黒猫:くろねこ]チャンを上野公園に誘った。",
+      "日差しが強い。蝉が[必死:ひっし]に鳴いているのが聞こえるほどに。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-01.png", "alt": "1" },
+      "約束の時間にはまだ早く、牛馬チャンは木陰で待ちながら、何気なく[球場:きゅうじょう]の方に目をやった——その一目が、離せなくなった。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-02.png", "alt": "2" },
+      "球場には観客もいなければ、[中継:ちゅうけい]カメラもない。ただ数人のユニフォーム姿の若者たちが、[雲一つない:くもひとつない]正午の日差しの下で、何度も何度もバットを振り、ボールを受け、塁間を走っている。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-03.png", "alt": "3" },
+      "汗でユニフォームは元の色が分からないほどに染まり、真っ赤な顔をしながらも、打席にしっかりと立ち、投手を見つめる目は一度も[瞬き:またたき]をしない。",
+      
+      "牛馬チャンはふと思う:世界はこんなに速く変わっていて、AIは小説も絵も、経理さえもこなせるようになった。この子たちが練習している、バットの角度、ボールを受ける感覚、走塁の[歩幅:ほはば]——本当にまだ意味があるのだろうか？",
+      "でも彼らには、そんなことを考えている暇はなさそうだ。",
+      "打球の乾いた音は、その前の千回、万回と、何も変わらないように聞こえる。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-04.png", "alt": "4" },
+      "黒猫チャンはいつの間にか隣に立っていた。首にはカメラを掛けているのに、それを構えようとはしない。彼もまた、球場をじっと見つめていた。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-05.png", "alt": "5" },
+      "牛馬チャンは尋ねた:「ねえ、あの子たちがあんなに練習して、意味があると思う？」",
+      "黒猫チャンはしばらく球場を眺めてから、ゆっくりと口を開いた:「今日、強くなれるかどうかと、世界が変わるかどうかって、たぶん別の話なんだよね」",
+      { "type": "image", "src": "/images/stories/episode-03/scene-06.png", "alt": "6" },
+      "牛馬チャンは何も言わず、瞳がそっと[輝:かがや]き、小さく[頷:うなず]いた。",
+      "球場からはまた、バットを振る鈍い音が響き、続いて若者たちが互いに掛け合う、[聞き取れない:ききとれない]けれど力強い[声援:せいえん]が聞こえてきた。",
+      { "type": "image", "src": "/images/stories/episode-03/scene-07.png", "alt": "7" },
+      "今日も一日がんばるぞい。",
+      "勝てると分かっているからじゃない。",
+      "ただ、この場所に立っているときは、「今のこの一球」だけが、全力を尽くす価値があるからだ。"
+    ],
+    "en": [
+      "On a rare free weekend, Gyuba-chan invited Kuroneko-chan to meet at Ueno Park.",
+      "The sun was fierce — fierce enough to hear the cicadas screaming their hearts out.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-01.png", "alt": "1" },
+      "Before the meeting time arrived, Gyuba-chan waited in the shade and glanced over toward the ballfield — one glance, and TA couldn't look away.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-02.png", "alt": "2" },
+      "No spectators, no broadcast cameras. Just a handful of kids in uniforms, swinging bats, catching balls, running bases, over and over, under a cloudless midday sun.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-03.png", "alt": "3" },
+      "Their uniforms were soaked dark with sweat, faces flushed red, but they stood steady at the plate, eyes locked on the pitcher, never blinking.",
+      
+      "A thought crossed Gyuba-chan's mind: the world is changing so fast — AI can write novels, paint, do the books now. This stuff these kids are practicing — swing angles, glove feel, base-running strides — does any of it still matter?",
+      "But they didn't seem to have time to wonder about that.",
+      "The crack of a ball connecting sounded no different than the thousandth time, or the ten-thousandth.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-04.png", "alt": "4" },
+      "Kuroneko-chan had appeared beside TA at some point, camera around the neck, not lifted to shoot. Just watching the field too, for a long while.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-05.png", "alt": "5" },
+      "Gyuba-chan asked: \"Do you think there's still a point to what they're practicing?\"",
+      "Kuroneko-chan watched the field a while longer before speaking slowly: \"Whether you get stronger today, and whether the world changes — those are probably two different things.\"",
+      { "type": "image", "src": "/images/stories/episode-03/scene-06.png", "alt": "6" },
+      "Gyuba-chan said nothing, but something lit up quietly in TA's eyes, and TA gave a small nod.",
+      "From the field came another dull crack of a bat, followed by shouts between the young players — unintelligible, but full of force.",
+      { "type": "image", "src": "/images/stories/episode-03/scene-07.png", "alt": "7" },
+      "Gonna do my best today too.",
+      "Not because TA knows it'll win.",
+      "But because, standing on this ground, only \"this one pitch, right now\" is worth giving everything to."
+    ]
+  }
+}

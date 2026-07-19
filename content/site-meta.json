@@ -1,0 +1,32 @@
+{
+  "siteName": {
+    "zh": "牛马酱和他的朋友们",
+    "ja": { "kanji": "牛馬チャンと仲間たち", "ruby": "ぎゅうばチャンとなかまたち" },
+    "en": "Gyuba-chan and Friends"
+  },
+  "slogan": {
+    "zh": "知道世界一团糟，还是要好好活着",
+    "ja": {
+      "kanji": "世界がめちゃくちゃだと知っていても、それでも大切に生きる",
+      "ruby": "せかいがめちゃくちゃだとしっていても、それでもたいせつにいきる"
+    },
+    "en": "Knowing the world's a mess, and choosing to love it anyway"
+  },
+  "nav": {
+    "home": { "zh": "首页", "ja": "ホーム", "en": "Home" },
+    "characters": { "zh": "角色图鉴", "ja": "キャラクター紹介", "en": "Characters" },
+    "stories": { "zh": "故事连载", "ja": "ものがたり", "en": "Stories" },
+    "about": { "zh": "关于本作", "ja": "作品について", "en": "About" }
+  },
+  "footerNav": {
+    "creator": { "zh": "关于创作者", "ja": "作者について", "en": "About the Creator" },
+    "news": { "zh": "更新记录", "ja": "お知らせ", "en": "News" },
+    "contact": { "zh": "联系我们", "ja": "お問い合わせ", "en": "Contact" },
+    "privacy": { "zh": "隐私政策", "ja": "プライバシーポリシー", "en": "Privacy Policy" },
+    "terms": { "zh": "利用规约", "ja": "利用規約", "en": "Terms of Use" }
+  },
+  "furiganaToggle": {
+    "show": { "zh": "显示假名", "ja": "ふりがな表示", "en": "Show Furigana" },
+    "hide": { "zh": "隐藏假名", "ja": "ふりがな非表示", "en": "Hide Furigana" }
+  }
+}

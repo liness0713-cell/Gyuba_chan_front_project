@@ -1,0 +1,59 @@
+{
+  "slug": "tanuki",
+  "status": "reserve",
+  "displayOrder": 3,
+  "species": {
+    "zh": "拟人化Q版狸猫",
+    "ja": "擬人化Qバージョンのたぬき",
+    "en": "Chibi anthropomorphic raccoon dog"
+  },
+  "name": {
+    "zh": "狸酱",
+    "ja": { "kanji": "狸チャン", "ruby": "たぬきチャン" },
+    "en": "Tanuki-chan"
+  },
+  "tagline": {
+    "zh": "最会照顾气氛，却最少被照顾",
+    "ja": {
+      "kanji": "一番みんなの空気を読むのに、一番気にかけてもらえない",
+      "ruby": "いちばんみんなのくうきをよむのに、いちばんきにかけてもらえない"
+    },
+    "en": "The one who reads the room best, and gets looked after least"
+  },
+  "colorTheme": "#E8D9C3",
+  "bio": {
+    "zh": [
+      "家族里体型最圆润、表情最夸张的一位。眼睛常年半眯着，看不太出情绪——只有极少数瞬间会突然睁大，露出一闪而过的疲惫或认真。任何尴尬的场面，一句冷笑话就能接住，圆滚滚的肚子情绪起伏大时还会拿来当鼓拍。",
+      "手边总带一只小酒壶，其实里面常常只装着茶或水——看起来很潇洒，其实没那么放得开。被问'你是不是也挺累的'，会笑嘻嘻地岔开：「哎呀～我这种糊涂狸猫哪懂什么累不累的～」，然后迅速转移话题。他很擅长逗别人开心，却不太擅长让别人看见自己不开心。"
+    ],
+    "ja": [
+      {
+        "kanji": "家族の中で一番丸みを帯びていて、一番表情が大きいキャラクター。目はいつも半分閉じていて、感情があまり読み取れない——ごく稀な瞬間だけ、目をぱっと見開いて、一瞬の疲れや真剣さがのぞく。どんな気まずい場面も、一言の冗談で切り抜けてしまう。感情が高ぶると、丸いお腹を太鼓代わりに叩くこともある。",
+        "ruby": "かぞくのなかでいちばんまるみをおびていて、いちばんひょうじょうがおおきいキャラクター。めはいつもはんぶんとじていて、かんじょうがあまりよみとれない——ごくまれなしゅんかんだけ、めをぱっとみひらいて、いっしゅんのつかれやしんけんさがのぞく。どんなきまずいばめんも、ひとことのじょうだんできりぬけてしまう。かんじょうがたかぶると、まるいおなかをたいこがわりにたたくこともある。"
+      },
+      {
+        "kanji": "手元にはいつも小さな酒瓶を持っているけれど、中身は実はお茶や水だったりする——一見洒落て見えるけど、実はそこまで吹っ切れていない。「あなたも結構疲れてるんじゃない」と聞かれると、笑いながらはぐらかす——「いやあ〜、このぼんやり狸には疲れとか分かりませんよ〜」、そしてすぐに話題を変えてしまう。人を笑わせるのは得意だけど、自分の落ち込みを見せるのはあまり得意じゃない。",
+        "ruby": "てもとにはいつもちいさなさかびんをもっているけれど、なかみはじつはおちゃやみずだったりする——いっけんしゃれてみえるけど、じつはそこまでふっきれていない。「あなたもけっこうつかれてるんじゃない」ときかれると、わらいながらはぐらかす——「いやあ〜、このぼんやりたぬきにはつかれとかわかりませんよ〜」、そしてすぐにわだいをかえてしまう。ひとをわらわせるのはとくいだけど、じぶんのおちこみをみせるのはあまりとくいじゃない。"
+      }
+    ],
+    "en": [
+      "The roundest, most expressive member of the family. Eyes perpetually half-closed, giving little away — except for the rare moment they suddenly open wide, flashing a glimpse of tiredness or seriousness. Any awkward moment gets defused with a single quip, and when the mood's really lively, that round belly doubles as a drum.",
+      "Always carries a little sake flask that, in fact, usually just holds tea or water — looks carefree, isn't quite as carefree as it looks. Asked \"aren't you tired too?\", the answer comes with a laugh and a deflection: \"Ehh~ this scatterbrained tanuki doesn't know what tired even means~\" — and the subject changes fast. Great at making others laugh, not so great at letting anyone see him not laughing."
+    ]
+  },
+  "catchphrase": {
+    "zh": "哎呀～我这种糊涂狸猫哪懂什么累不累的～",
+    "ja": {
+      "kanji": "いやあ〜、このぼんやり狸には疲れとか分かりませんよ〜",
+      "ruby": "いやあ〜、このぼんやりたぬきにはつかれとかわかりませんよ〜"
+    },
+    "en": "Ehh~ this scatterbrained tanuki doesn't know what tired even means~"
+  },
+  "relations": [],
+  "images": {
+    "portrait": "/images/characters/tanuki/portrait.png",
+    "icon": "/images/characters/tanuki/icon.png",
+    "gallery": []
+  },
+  "appearsInStories": []
+}
