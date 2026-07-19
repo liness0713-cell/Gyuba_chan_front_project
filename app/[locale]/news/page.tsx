@@ -4,9 +4,9 @@ import { isValidLocale } from "@/lib/i18n";
 const CONTENT = {
   heading: { zh: "更新记录", ja: "お知らせ", en: "News" },
   placeholder: {
-    zh: "TODO: 暂无公告，后续用于发布新故事/网站改版通知。",
-    ja: "TODO: お知らせは現在ありません。今後、新しい物語やサイト改修の告知に使用します。",
-    en: "TODO: No announcements yet. This will be used for future story releases and site updates.",
+    zh: "目前还没有新公告，牛马酱一家正在筹备下一集，敬请期待。",
+    ja: "現在お知らせはありません。牛馬チャン一家は次のエピソードを準備中です。お楽しみに。",
+    en: "No announcements yet. Gyuba-chan's family is busy preparing the next episode — stay tuned.",
   },
 } as const;
 
