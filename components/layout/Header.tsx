@@ -22,11 +22,16 @@ const NAV_ITEMS: Array<{ key: keyof SiteMeta["nav"]; path: string }> = [
 
 export default function Header({ locale, siteMeta }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [furiganaVisible, setFuriganaVisible] = useState(false);
 
   useEffect(() => {
     // 根 layout 无法根据 [locale] 动态设置 <html lang>，这里挂载后纠正。
     document.documentElement.lang = locale;
   }, [locale]);
+
+  useEffect(() => {
+    document.body.classList.toggle("no-furigana", !furiganaVisible);
+  }, [furiganaVisible]);
 
   return (
     <header className="sticky top-0 z-20 border-b border-[#4a3f35]/10 bg-[#fff9f0]/95 backdrop-blur">
@@ -53,7 +58,12 @@ export default function Header({ locale, siteMeta }: HeaderProps) {
             </Link>
           ))}
           <LanguageSwitcher currentLocale={locale} />
-          <FuriganaToggle locale={locale} labels={siteMeta.furiganaToggle} />
+          <FuriganaToggle
+            locale={locale}
+            labels={siteMeta.furiganaToggle}
+            visible={furiganaVisible}
+            onToggle={() => setFuriganaVisible((v) => !v)}
+          />
         </nav>
 
         {/* 移动端：< md 收起为汉堡菜单 */}
@@ -84,7 +94,12 @@ export default function Header({ locale, siteMeta }: HeaderProps) {
           ))}
           <div className="flex items-center justify-between pt-2">
             <LanguageSwitcher currentLocale={locale} />
-            <FuriganaToggle locale={locale} labels={siteMeta.furiganaToggle} />
+            <FuriganaToggle
+              locale={locale}
+              labels={siteMeta.furiganaToggle}
+              visible={furiganaVisible}
+              onToggle={() => setFuriganaVisible((v) => !v)}
+            />
           </div>
         </nav>
       )}

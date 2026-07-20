@@ -58,7 +58,7 @@ export default function CharacterDetail({ character, locale }: CharacterDetailPr
   const relatedStories = getStoriesByCharacterSlug(character.slug);
 
   return (
-    <article className="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <article className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
       <div className="flex flex-col items-center gap-6 sm:flex-row sm:items-start">
         <div
           className="relative aspect-[350/530] w-48 shrink-0 overflow-hidden rounded-2xl border-[0.5px] sm:w-56 md:w-64"
@@ -71,7 +71,7 @@ export default function CharacterDetail({ character, locale }: CharacterDetailPr
             className="object-contain"
           />
         </div>
-        <div className="flex flex-col items-center gap-2 text-center sm:items-start sm:text-left">
+        <div className="flex min-w-0 flex-col items-center gap-2 text-center sm:items-start sm:text-left">
           {character.status === "reserve" && (
             <span className="rounded-full bg-[#4a3f35]/10 px-3 py-1 text-xs">
               {COMING_SOON_LABEL[locale]}

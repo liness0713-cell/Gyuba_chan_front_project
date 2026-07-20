@@ -20,7 +20,11 @@
       "Bash(python3 -c ' *)",
       "Bash(pkill -f \"next dev\")",
       "Bash(npx eslint *)",
-      "Bash(grep *)"
+      "Bash(grep *)",
+      "Bash(lsof -i :3000 -sTCP:LISTEN)",
+      "Bash(nohup npm run dev)",
+      "Read(//tmp/**)",
+      "Bash(node *)"
     ]
   }
 }

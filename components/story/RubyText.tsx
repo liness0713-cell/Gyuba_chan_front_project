@@ -29,16 +29,41 @@ function renderMarkedString(text: string, keyPrefix: string): ReactNode[] {
   return nodes;
 }
 
+// 句读分隔符：假名注音与汉字里对应位置保留相同的标点，可以用它们把长段落
+// 切成多个 <ruby> 片段。浏览器不会在单个 <ruby> 内部换行，一整段话放进
+// 一个 <ruby> 会在窄屏下把整行撑爆（详见角色详情页 furigana 溢出问题）；
+// 切成多段后，浏览器可以在片段之间正常换行。
+const SEGMENT_DELIMITER = /(?<=[。、！？!?」—])/;
+
+function splitAlignedSegments(
+  kanji: string,
+  ruby: string
+): Array<{ kanji: string; ruby: string }> | null {
+  const kanjiParts = kanji.split(SEGMENT_DELIMITER).filter(Boolean);
+  const rubyParts = ruby.split(SEGMENT_DELIMITER).filter(Boolean);
+  if (kanjiParts.length !== rubyParts.length) return null;
+  return kanjiParts.map((part, i) => ({ kanji: part, ruby: rubyParts[i] }));
+}
+
 function renderJaText(content: JaText, keyPrefix: string): ReactNode {
   if (typeof content === "string") {
     return renderMarkedString(content, keyPrefix);
   }
-  return (
-    <ruby>
-      {content.kanji}
-      <rt>{content.ruby}</rt>
+  const segments = splitAlignedSegments(content.kanji, content.ruby);
+  if (!segments || segments.length <= 1) {
+    return (
+      <ruby>
+        {content.kanji}
+        <rt>{content.ruby}</rt>
+      </ruby>
+    );
+  }
+  return segments.map((seg, i) => (
+    <ruby key={`${keyPrefix}-${i}`}>
+      {seg.kanji}
+      <rt>{seg.ruby}</rt>
     </ruby>
-  );
+  ));
 }
 
 interface RubyTextProps {
