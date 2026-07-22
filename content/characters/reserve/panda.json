@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/panda/portrait.png",
-    "icon": "/images/characters/panda/icon.png",
+    "portrait": "/images/characters/panda/portrait.webp",
+    "icon": "/images/characters/panda/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

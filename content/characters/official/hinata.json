@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/hinata/portrait.png",
-    "icon": "/images/characters/hinata/icon.png",
+    "portrait": "/images/characters/hinata/portrait.webp",
+    "icon": "/images/characters/hinata/icon.webp",
     "gallery": [
       "/images/characters/hinata/front.png",
       "/images/characters/hinata/side.png",

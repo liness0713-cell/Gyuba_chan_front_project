@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/usagi/portrait.png",
-    "icon": "/images/characters/usagi/icon.png",
+    "portrait": "/images/characters/usagi/portrait.webp",
+    "icon": "/images/characters/usagi/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

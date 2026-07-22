@@ -60,8 +60,8 @@
     }
   ],
   "images": {
-    "portrait": "/images/characters/hiyoko/portrait.png",
-    "icon": "/images/characters/hiyoko/icon.png",
+    "portrait": "/images/characters/hiyoko/portrait.webp",
+    "icon": "/images/characters/hiyoko/icon.webp",
     "gallery": [
       "/images/characters/hiyoko/front.png",
       "/images/characters/hiyoko/side.png",

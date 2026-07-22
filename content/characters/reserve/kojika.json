@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/kojika/portrait.png",
-    "icon": "/images/characters/kojika/icon.png",
+    "portrait": "/images/characters/kojika/portrait.webp",
+    "icon": "/images/characters/kojika/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

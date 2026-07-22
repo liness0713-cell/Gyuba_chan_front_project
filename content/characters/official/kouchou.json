@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/kouchou/portrait.png",
-    "icon": "/images/characters/kouchou/icon.png",
+    "portrait": "/images/characters/kouchou/portrait.webp",
+    "icon": "/images/characters/kouchou/icon.webp",
     "gallery": [
       "/images/characters/kouchou/front.png",
       "/images/characters/kouchou/side.png",

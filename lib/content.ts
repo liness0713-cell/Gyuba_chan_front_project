@@ -178,13 +178,21 @@ const HERO_FALLBACK_IMAGES = ["/images/shared/family-photo.png"];
 /**
  * 首页 Hero 轮播图：读取 public/images/hero/ 目录下的图片，有几张显示几张，
  * 按文件名排序。目录为空或不存在时回退到占位家族合影。
+ * 同名图片存在多种格式时（如 hero1.png 和 hero1.webp 并存），优先使用 .webp，避免重复展示。
  */
 export function getHeroImages(): string[] {
   if (!fs.existsSync(HERO_IMAGES_DIR)) return HERO_FALLBACK_IMAGES;
-  const files = fs
-    .readdirSync(HERO_IMAGES_DIR)
-    .filter((file) => HERO_IMAGE_EXTENSIONS.includes(path.extname(file).toLowerCase()))
-    .sort();
+  const byStem = new Map<string, string>();
+  for (const file of fs.readdirSync(HERO_IMAGES_DIR)) {
+    const ext = path.extname(file).toLowerCase();
+    if (!HERO_IMAGE_EXTENSIONS.includes(ext)) continue;
+    const stem = file.slice(0, -ext.length);
+    const existing = byStem.get(stem);
+    if (!existing || (ext === ".webp" && path.extname(existing).toLowerCase() !== ".webp")) {
+      byStem.set(stem, file);
+    }
+  }
+  const files = [...byStem.values()].sort();
   if (files.length === 0) return HERO_FALLBACK_IMAGES;
   return files.map((file) => `/images/hero/${file}`);
 }

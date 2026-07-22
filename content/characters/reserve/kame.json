@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/kame/portrait.png",
-    "icon": "/images/characters/kame/icon.png",
+    "portrait": "/images/characters/kame/portrait.webp",
+    "icon": "/images/characters/kame/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

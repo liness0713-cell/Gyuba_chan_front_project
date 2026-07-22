@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/tanuki/portrait.png",
-    "icon": "/images/characters/tanuki/icon.png",
+    "portrait": "/images/characters/tanuki/portrait.webp",
+    "icon": "/images/characters/tanuki/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

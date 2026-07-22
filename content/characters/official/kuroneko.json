@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/kuroneko/portrait.png",
-    "icon": "/images/characters/kuroneko/icon.png",
+    "portrait": "/images/characters/kuroneko/portrait.webp",
+    "icon": "/images/characters/kuroneko/icon.webp",
     "gallery": [
       "/images/characters/kuroneko/front.png",
       "/images/characters/kuroneko/side.png",

@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/namakemono/portrait.png",
-    "icon": "/images/characters/namakemono/icon.png",
+    "portrait": "/images/characters/namakemono/portrait.webp",
+    "icon": "/images/characters/namakemono/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import notFoundImage from "@/public/images/404.png";
+import notFoundImage from "@/public/images/404.webp";
 
 // 顶层全局 404：捕获不带合法 locale 前缀（或完全不存在）的路径。
 // 各语言下的详细页面 404（如未知角色 slug）由 notFound() 触发，也会落到这里，

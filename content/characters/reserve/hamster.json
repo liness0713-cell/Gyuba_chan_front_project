@@ -51,8 +51,8 @@
   },
   "relations": [],
   "images": {
-    "portrait": "/images/characters/hamster/portrait.png",
-    "icon": "/images/characters/hamster/icon.png",
+    "portrait": "/images/characters/hamster/portrait.webp",
+    "icon": "/images/characters/hamster/icon.webp",
     "gallery": []
   },
   "appearsInStories": []

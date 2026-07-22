@@ -23,7 +23,7 @@
     },
     "en": "The alarm goes off for the third time. A new day, the same self."
   },
-  "coverImage": "/images/stories/episode-01/cover.png",
+  "coverImage": "/images/stories/episode-01/cover.webp",
   "featuredCharacters": ["gyuuba"],
   "content": {
     "zh": [
@@ -34,14 +34,14 @@
       "手机屏幕亮起来，是妈妈发来的消息:「起床了吗？」",
       "嗯。起了。",
       "牛马也是要打卡的。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-01.png", "alt": "牛马酱瘫在床上，眼神死地看着响个不停的闹钟" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-01.webp", "alt": "牛马酱瘫在床上，眼神死地看着响个不停的闹钟" },
       "爬起来，套上那件洗到发白的衬衫，把领带扶正——扶正的瞬间，忽然想起昨天下班那一刻，眼睛里那两颗差点跳出来的星星。",
       "对，就是那种感觉。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-02.png", "alt": "牛马酱对着镜子扶正领带，眼中闪过一瞬星光的回忆" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-02.webp", "alt": "牛马酱对着镜子扶正领带，眼中闪过一瞬星光的回忆" },
       "虽然不知道今天会不会又开一场没意义的会，会不会又收到「已读不回」的邮件，但至少现在，窗外的光是新的，咖啡是热的，今天，还没被过完。",
       "今日も一日がんばるぞい。",
       "新的一天，同样的自己，继续加油喔。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-03.png", "alt": "牛马酱端着咖啡站在窗边，望着清晨的光" }
+      { "type": "image", "src": "/images/stories/episode-01/scene-03.webp", "alt": "牛马酱端着咖啡站在窗边，望着清晨的光" }
     ],
     "ja": [
       "07:00 AM。",
@@ -51,14 +51,14 @@
       "スマホの画面が光る。母からのメッセージ:「起きた？」",
       "うん、起きたよ。",
       "[牛馬:ぎゅうば]にもタイムカードがあるからね。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-01.png", "alt": "鳴り続ける目覚まし時計を、眼(がん)死(し)で見つめる牛馬チャン" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-01.webp", "alt": "鳴り続ける目覚まし時計を、眼(がん)死(し)で見つめる牛馬チャン" },
       "起き上がって、[色あせた:いろあせた]ワイシャツに袖を通す。ネクタイを直す瞬間、ふと昨日の[退社:たいしゃ]の瞬間、目に浮かんだ二つの星を思い出す。",
       "そう、あの[感覚:かんかく]。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-02.png", "alt": "鏡の前でネクタイを直しながら、昨日の星の光をふと思い出す牛馬チャン" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-02.webp", "alt": "鏡の前でネクタイを直しながら、昨日の星の光をふと思い出す牛馬チャン" },
       "今日もまた[意味:いみ]のない会議があるかもしれない、[既読:きどく]スルーのメールが来るかもしれない。でも今、窓の外の光は新しくて、コーヒーは[温:あたた]かくて、今日はまだ終わっていない。",
       "今日も一日がんばるぞい。",
       "新しい一日、変わらない自分、また今日もがんばろう。",
-      { "type": "image", "src": "/images/stories/episode-01/scene-03.png", "alt": "コーヒーを片手に窓辺で朝の光を眺める牛馬チャン" }
+      { "type": "image", "src": "/images/stories/episode-01/scene-03.webp", "alt": "コーヒーを片手に窓辺で朝の光を眺める牛馬チャン" }
     ],
     "en": [
       "07:00 AM.",
@@ -68,14 +68,14 @@
       "Phone lights up. A message from Mom: \"You up?\"",
       "Yeah. I'm up.",
       "Even a workhorse clocks in.",
-      { "type": "image", "src": "/images/stories/episode-01/scene-01.png", "alt": "Gyuba-chan staring dead-eyed at the still-ringing alarm clock" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-01.webp", "alt": "Gyuba-chan staring dead-eyed at the still-ringing alarm clock" },
       "Getting up, sliding into that faded dress shirt. Straightening the tie — and for a second, remembering yesterday's clock-out moment, those two stars that nearly leapt out of these eyes.",
       "Yeah. That feeling.",
-      { "type": "image", "src": "/images/stories/episode-01/scene-02.png", "alt": "Fixing the tie in the mirror, a flicker of yesterday's starlight in memory" },
+      { "type": "image", "src": "/images/stories/episode-01/scene-02.webp", "alt": "Fixing the tie in the mirror, a flicker of yesterday's starlight in memory" },
       "No idea if today's got another pointless meeting waiting, another email left on read. But right now, the light outside is new, the coffee's hot, and today hasn't been used up yet.",
       "Gonna do my best today too.",
       "A new day, the same me — let's go again.",
-      { "type": "image", "src": "/images/stories/episode-01/scene-03.png", "alt": "Gyuba-chan by the window with a cup of coffee, watching the morning light" }
+      { "type": "image", "src": "/images/stories/episode-01/scene-03.webp", "alt": "Gyuba-chan by the window with a cup of coffee, watching the morning light" }
     ]
   }
 }
