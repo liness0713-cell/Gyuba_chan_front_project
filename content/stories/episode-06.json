@@ -1,0 +1,88 @@
+{
+  "slug": "episode-06",
+  "episodeNumber": 6,
+  "series": {
+    "zh": "科普篇",
+    "ja": { "kanji": "解説編", "ruby": "かいせつへん" },
+    "en": "Explainer Arc"
+  },
+  "arc": {
+    "zh": "大型分布式网站架构",
+    "ja": { "kanji": "大規模分散ウェブサイト構造", "ruby": "だいきぼぶんさんウェブサイトこうぞう" },
+    "en": "Large-Scale Distributed Website Architecture"
+  },
+  "arcPart": 1,
+  "arcTotal": 6,
+  "title": {
+    "zh": "从一台服务器到扛住双十一",
+    "ja": {
+      "kanji": "一台の鯖から双十一に耐えるまで",
+      "ruby": "いちだいのさばからダブルイレブンにたえるまで"
+    },
+    "en": "From One Server to Surviving the Big Sale Day"
+  },
+  "publishedDate": "2026-07-25",
+  "summary": {
+    "zh": "候鳥チャン的手机在双十一打不开一个购物网站，黒猫チャン借这个机会，从最早的单机时代讲起，拆解一个网站为什么会「扛不住」。",
+    "ja": {
+      "kanji": "候鳥チャンの携帯が双十一の日に買い物サイトを開けなかった。黒猫チャンはそれをきっかけに、一番最初の一台鯖の時代から語り始め、サイトがなぜ「耐えられなくなる」のかを解き明かす。",
+      "ruby": "わたりチャンのけいたいがダブルイレブンのひにかいものサイトをひらけなかった。くろねこチャンはそれをきっかけに、いちばんさいしょのいちだいさばのじだいからかたりはじめ、サイトがなぜ「たえられなくなる」のかをときあかす。"
+    },
+    "en": "Migratory-chan's phone couldn't load a shopping site on Singles' Day. Black Cat-chan uses the moment to explain, starting from the earliest single-server era, why a website can end up unable to keep up."
+  },
+  "coverImage": "/images/stories/episode-06/cover.webp",
+  "featuredCharacters": ["kouchou", "kuroneko"],
+  "content": {
+    "zh": [
+      "傍晚六点半，候鳥チャン拖着一天飞行的疲惫刚落地，习惯性地打开手机想随手挑双十一的折扣鞋。屏幕转了很久的圈，最后弹出一个冷冰冰的错误提示。她皱着眉又点了三次，指尖悬在屏幕上，像是在等一个不会来的回应。旁边石阶上，黒猫チャン正眯着眼晒太阳，尾巴一下一下扫着地面。",
+      { "type": "image", "src": "/images/stories/episode-06/scene-01.webp", "alt": "候鳥チャン站在手机加载失败画面前，黒猫チャン在旁边石阶上晒太阳" },
+      "她收起手机，转头看向黒猫チャン，语气里带着点不服气：\"我今天路过一个卖东西的网站，双十一那天直接打不开了，你说这是为什么？平时点开明明很快的。\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-02.webp", "alt": "候鳥チャン转头向黒猫チャン发问，表情带点不服气" },
+      "黒猫チャン把尾巴收回来，眼神亮了一下，像是找到了一个有意思的话题：\"你平时点开的那个'很快'，其实背后只有一台电脑在扛着——它既要存你要买的每一件商品信息，又要算你点进去的每一个请求。双十一那天，不是一个人来看鞋，是几十万个人同时来看鞋。\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-03.webp", "alt": "黒猫チャン眼神发亮，开始解说，背景有简化的服务器示意元素" },
+      "她顿了顿，用爪子在地上画了一个小方块。\"最早的时候，一个网站真的就是一台电脑——存数据的地方(数据库)和处理请求的地方(应用程序)挤在同一个房间里。平时人少，这台电脑一个人应付得来，谁进来它都能好好招呼一下。\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-04.webp", "alt": "黒猫チャン用爪子在地上画一个方块，示意单机时代的结构" },
+      "候鳥チャン插嘴：\"那后来呢？人多了不就撑不住了吗？\"黒猫チャン点点头：\"对，第一次撑不住的时候，大家以为只是'这台电脑不够快'，于是换了台更贵更快的电脑——这叫垂直扩展。可问题很快又回来了：电脑再快，也只有一个脑子。当几十万人同时喊它的名字，它没办法一边记账、一边接待客人，两件事挤在同一个脑子里，谁都别想快。",
+      { "type": "image", "src": "/images/stories/episode-06/scene-05.webp", "alt": "黒猫チャン站在原方块旁，画面示意电脑升级后依然拥堵" },
+      "黒猫チャン站起身，在地上又画了两个方块，中间连了一条线。\"于是有人想到，干脆把这两件事分开——一台电脑专门管账本(数据库)，另一台专门招呼客人(应用服务器)。两边各自轻松了，但新问题又冒出来了：如果招呼客人的那台电脑，一次只能站一个人在门口，后面排队的人还是要等。\"她把其中一个方块又画成了三个并排的方块。\"所以后来又加了个'领位员'——负载均衡，来的客人往三个门里分流，谁排的队短就往谁那边带。\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-06.webp", "alt": "黒猫チャン画出两个分离的方块与三个并排方块，示意分层与负载均衡" },
+      "候鳥チャン低头看着地上的方块和线，若有所思，又看了眼手机里那个已经消失的错误提示。\"所以我今天遇到的，其实是那个'记账+招呼客人'挤在一个脑子里的老问题？\"黒猫チャン笑了笑：\"也可能是，也可能是后面章节的问题——因为拆开之后，还会出新的麻烦。但至少现在你知道了：网站'卡住'从来不是一句'服务器不行'能打发的，它背后是一整条'谁扛不住了、就拆掉重新分工'的历史。\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-07.webp", "alt": "候鳥チャン若有所思地看着地上的图示，黒猫チャン微笑" },
+      "黒猫チャン尾巴一甩，指了指刚才画的三个方块。\"不过你猜——把'招呼客人'的活儿分给三个人之后，账本那一台电脑，会不会也开始撑不住了？\"候鳥チャン愣了一下：\"啊……它一直是一个人啊。\"黒猫チャン眨了眨眼，没再说下去。"
+    ],
+    "ja": [
+      "[夕方:ゆうがた][六時半:ろくじはん]、[候鳥:わたり]チャンは[一日:いちにち][飛:と]び[回:まわ]った[疲:つか]れを[引:ひ]きずったまま[着地:ちゃくち]して、いつものように[携帯:けいたい]を[開:ひら]いて[双十一:ダブルイレブン]の[割引靴:わりびきぐつ]を[選:えら]ぼうとした。[画面:がめん]はぐるぐると[長:なが]く[回:まわ]り[続:つづ]け、[最後:さいご]には[冷:つめ]たいエラー[表示:ひょうじ]が[出:で]てきた。[彼女:かのじょ]は[眉:まゆ]をひそめて[三回:さんかい][押:お]し[直:なお]したが、[指先:ゆびさき]は[画面:がめん]の[上:うえ]で[来:こ]ないはずの[返事:へんじ]を[待:ま]つように[浮:う]いたままだった。[隣:となり]の[石段:いしだん]では、[黒猫:くろねこ]チャンが[目:め]を[細:ほそ]めて[日向:ひなた]ぼっこをしながら、[尻尾:しっぽ]をゆらゆらと[地面:じめん]に[擦:こす]りつけていた。",
+      { "type": "image", "src": "/images/stories/episode-06/scene-01.webp", "alt": "[候鳥:わたり]チャンが[携帯:けいたい]のエラー[画面:がめん]の[前:まえ]に[立:た]ち、[黒猫:くろねこ]チャンは[隣:となり]の[石段:いしだん]で[日向:ひなた]ぼっこをしている" },
+      "[彼女:かのじょ]は[携帯:けいたい]をしまい、[黒猫:くろねこ]チャンの[方:ほう]を[振:ふ]り[向:む]いて、どこか[納得:なっとく]いかない[口調:くちょう]で[言:い]った。「[今日:きょう]、[買:か]い[物:もの]サイトの[前:まえ]を[通:とお]ったんだけど、[双十一:ダブルイレブン]の[日:ひ]に[全然:ぜんぜん][繋:つな]がらなかったんだよね、なんで？[普段:ふだん]は[開:ひら]くとすぐ[表示:ひょうじ]されるのに。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-02.webp", "alt": "[候鳥:わたり]チャンが[振:ふ]り[向:む]いて[黒猫:くろねこ]チャンに[問:と]いかける、どこか[納得:なっとく]いかない[表情:ひょうじょう]" },
+      "[黒猫:くろねこ]チャンは[尻尾:しっぽ]を[引:ひ]っ[込:こ]め、[目:め]をきらりと[輝:かがや]かせた。[面白:おもしろ]い[話題:わだい]を[見:み]つけたような[表情:ひょうじょう]だった。「あなたが[普段:ふだん][開:ひら]く[時:とき]に『[速:はや]い』と[感:かん]じてるの、[実:じつ]はその[裏:うら]で[一台:いちだい]の[鯖:さば]だけが[頑張:がんば]って[支:ささ]えてるのよ——あなたが[買:か]いたい[商品:しょうひん][一:ひと]つ[一:ひと]つの[情報:じょうほう]も[保存:ほぞん]して、あなたが[押:お]した[一:ひと]つ[一:ひと]つの[要求:ようきゅう]も[計算:けいさん]してる。[双十一:ダブルイレブン]の[日:ひ]は、[一人:ひとり]だけが[靴:くつ]を[見:み]に[来:く]るんじゃなくて、[何十万人:なんじゅうまんにん]も[同時:どうじ]に[見:み]に[来:く]るの。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-03.webp", "alt": "[黒猫:くろねこ]チャンが[目:め]を[輝:かがや]かせて[解説:かいせつ]を[始:はじ]める、[背景:はいけい]に[簡略化:かんりゃくか]された[鯖:さば]の[図:ず]" },
+      "[彼女:かのじょ]は[少:すこ]し[間:ま]を[置:お]いて、[爪:つめ]で[地面:じめん]に[小:ちい]さな[四角:しかく]を[描:えが]いた。「[一番:いちばん][最初:さいしょ]の[頃:ころ]、[一:ひと]つのサイトは[本当:ほんとう]に[一台:いちだい]の[鯖:さば]だけだったの——データを[保存:ほぞん]する[場所:ばしょ]([鯖:サーバー])と、[要求:ようきゅう]を[処理:しょり]する[場所:ばしょ]([応用:アプリ])が[同:おな]じ[部屋:へや]に[詰:つ]め[込:こ]まれてた。[普段:ふだん][人:ひと]が[少:すく]なければ、この[一台:いちだい]だけで[十分:じゅうぶん][対応:たいおう]できて、[誰:だれ]が[来:き]てもちゃんと[相手:あいて]をしてあげられたの。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-04.webp", "alt": "[黒猫:くろねこ]チャンが[爪:つめ]で[地面:じめん]に[四角:しかく]を[描:えが]き、[単機:たんき][時代:じだい]の[構造:こうぞう]を[示:しめ]す" },
+      "[候鳥:わたり]チャンが[口:くち]を[挟:はさ]んだ。「それで、その[後:あと]は？[人:ひと]が[増:ふ]えたら[結局:けっきょく][耐:た]えられなくなるんじゃない？」[黒猫:くろねこ]チャンは[頷:うなず]いた。「そう、[最初:さいしょ]に[耐:た]えられなくなった[時:とき]、みんなは『この[鯖:さば]が[遅:おそ]いだけ』だと[思:おも]って、もっと[高価:こうか]でもっと[速:はや]い[鯖:さば]に[交換:こうかん]したの——これを[垂直:すいちょく][拡張:かくちょう]と[呼:よ]ぶ。でも[問題:もんだい]はすぐにまた[戻:もど]ってきた:[鯖:さば]がどんなに[速:はや]くても、[脳:のう]は[一:ひと]つだけ。[何十万人:なんじゅうまんにん]もが[同時:どうじ]にその[名前:なまえ]を[呼:よ]んだら、[帳簿:ちょうぼ]をつけながらお[客:きゃく]さんの[相手:あいて]をすることなんてできない。[二:ふた]つのことを[同:おな]じ[脳:のう]に[詰:つ]め[込:こ]んだら、どっちも[速:はや]くなりようがないの。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-05.webp", "alt": "[黒猫:くろねこ]チャンが[元:もと]の[四角:しかく]の[隣:となり]に[立:た]ち、[鯖:さば][交換:こうかん]しても[詰:つ]まったままの[様子:ようす]を[示:しめ]す" },
+      "[黒猫:くろねこ]チャンは[立:た]ち[上:あ]がり、[地面:じめん]にもう[二:ふた]つの[四角:しかく]を[描:えが]いて、[間:あいだ]に[一本:いっぽん]の[線:せん]を[繋:つな]いだ。「それで[誰:だれ]かが[考:かんが]えたの、いっそこの[二:ふた]つを[分:わ]けてしまおうって——[一台:いちだい]は[帳簿:ちょうぼ]([鯖:さば])だけを[管理:かんり]して、もう[一台:いちだい]はお[客:きゃく]さんの[相手:あいて]([応用:アプリ][鯖:さば])だけをする。それぞれ[楽:らく]になったけど、[新:あたら]しい[問題:もんだい]がまた[出:で]てきた:お[客:きゃく]さんの[相手:あいて]をする[方:ほう]の[鯖:さば]が、[一度:いちど]に[一人:ひとり]しか[入口:いりぐち]に[立:た]てないなら、[後:うし]ろに[並:なら]ぶ[人:ひと]はやっぱり[待:ま]たされる。」[彼女:かのじょ]は[四角:しかく]の[一:ひと]つを[三:みっ]つ[並:なら]んだ[四角:しかく]に[描:えが]き[直:なお]した。「だから[後:あと]で『[案内係:あんないがかり]』——[負荷:ふか][分散:ぶんさん]を[追加:ついか]したの。[来:き]たお[客:きゃく]さんを[三:みっ]つの[入口:いりぐち]に[振:ふ]り[分:わ]けて、[誰:だれ]の[列:れつ]が[短:みじか]いかで[案内:あんない]するのよ。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-06.webp", "alt": "[黒猫:くろねこ]チャンが[分離:ぶんり]した[二:ふた]つの[四角:しかく]と[三:みっ]つ[並:なら]んだ[四角:しかく]を[描:えが]く、[分層:ぶんそう]と[負荷:ふか][分散:ぶんさん]を[示:しめ]す" },
+      "[候鳥:わたり]チャンは[地面:じめん]の[四角:しかく]と[線:せん]を[見下:みお]ろしながら、[何:なに]か[考:かんが]え[込:こ]むような[顔:かお]をして、また[携帯:けいたい]の[中:なか]の、すでに[消:き]えたエラー[表示:ひょうじ]をちらりと[見:み]た。「じゃあ[私:わたし]が[今日:きょう][遭遇:そうぐう]したのは、あの『[帳簿:ちょうぼ][係:がかり]とお[客:きゃく]さんの[相手:あいて]が[同:おな]じ[脳:のう]に[詰:つ]め[込:こ]まれてた』[昔:むかし]からの[問題:もんだい]ってこと?」[黒猫:くろねこ]チャンは[微笑:ほほえ]んだ。「そうかもしれないし、[この後:このあと]の[章:しょう]の[問題:もんだい]かもしれない——だって[分:わ]けた[後:あと]も、[新:あたら]しい[面倒:めんどう]がまた[出:で]てくるから。でも[少:すく]なくとも[今:いま]、あなたは[分:わ]かったはず:サイトが『[固:かた]まる』のは、[一言:ひとこと]『[鯖:さば]がダメ』で[片付:かたづ]けられることじゃなくて、その[裏:うら]には『[誰:だれ]が[耐:た]えられなくなったら、[分解:ぶんかい]して[役割:やくわり]を[分:わ]け[直:なお]す』っていう[一連:いちれん]の[歴史:れきし]があるの。」",
+      { "type": "image", "src": "/images/stories/episode-06/scene-07.webp", "alt": "[候鳥:わたり]チャンが[考:かんが]え[込:こ]む[表情:ひょうじょう]で[図:ず]を[見:み]つめ、[黒猫:くろねこ]チャンは[微笑:ほほえ]んでいる" },
+      "[黒猫:くろねこ]チャンは[尻尾:しっぽ]を[一振:ひとふ]りして、さっき[描:えが]いた[三:みっ]つの[四角:しかく]を[指:ゆびさ]した。「でも[当:あ]ててみて——お[客:きゃく]さんの[相手:あいて]の[仕事:しごと]を[三人:さんにん]に[分:わ]けたら、[帳簿:ちょうぼ][係:がかり]のあの[一台:いちだい]も、そのうち[耐:た]えられなくなるんじゃない?」[候鳥:わたり]チャンは[一瞬:いっしゅん][固:かた]まった。「あ……ずっと[一人:ひとり]のままだ。」[黒猫:くろねこ]チャンは[目:め]をぱちりとさせて、それ[以上:いじょう]は[語:かた]らなかった。"
+    ],
+    "en": [
+      "It's 6:30 in the evening. Migratory-chan has just landed after a full day of flying, still worn out, and out of habit opens her phone to pick out discounted shoes for the big sale day. The screen spins for a long time, then a cold error message appears. She frowns and taps three more times, her finger hovering as if waiting for a reply that isn't coming. Beside her on the stone steps, Black Cat-chan sits with eyes narrowed in the sun, tail sweeping lazily across the ground.",
+      { "type": "image", "src": "/images/stories/episode-06/scene-01.webp", "alt": "Migratory-chan standing in front of a phone's error screen, Black Cat-chan sunbathing on the steps nearby" },
+      "She puts her phone away and turns to Black Cat-chan, a little indignant. \"I passed by a shopping site today — it just wouldn't load on Singles' Day. Why does that happen? It's always so fast normally.\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-02.webp", "alt": "Migratory-chan turning to ask Black Cat-chan a question, slightly indignant expression" },
+      "Black Cat-chan pulls her tail back in, eyes lighting up like she's found an interesting topic. \"That 'fast' you feel when you normally open it — behind that, there's really just one server holding everything up. It's storing information about every single product you might want to buy, and calculating every single request you click. On Singles' Day, it's not one person coming to look at shoes — it's hundreds of thousands of people showing up at once.\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-03.webp", "alt": "Black Cat-chan's eyes lighting up as she begins explaining, a simplified server diagram in the background" },
+      "She pauses, then draws a little square on the ground with her paw. \"In the very beginning, a website really was just one machine — the place that stores data (the database) and the place that processes requests (the application) crammed into the same room. When there weren't many visitors, this one machine could handle it fine, greeting everyone who came in properly.\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-04.webp", "alt": "Black Cat-chan drawing a square on the ground with her paw, illustrating the single-server era" },
+      "Migratory-chan cuts in. \"So then what? Doesn't it just break down once there are more people?\" Black Cat-chan nods. \"Right — the first time it broke down, everyone assumed the machine just wasn't fast enough, so they swapped it for a pricier, faster one. That's called vertical scaling. But the problem came right back: no matter how fast the machine is, it still only has one brain. When hundreds of thousands of people call its name at once, it can't keep the books and greet customers at the same time. Cram two jobs into one brain, and neither one gets to be fast.\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-05.webp", "alt": "Black Cat-chan standing beside the original square, showing the machine still jammed even after being upgraded" },
+      "Black Cat-chan stands up and draws two more squares on the ground, connecting them with a line. \"So someone thought — why not just split these two jobs apart? One machine handles only the ledger (the database), another only greets customers (the application server). Each side got easier, but a new problem appeared: if the customer-greeting machine can only stand one person at the door at a time, the people lined up behind still have to wait.\" She redraws one of the squares into three squares side by side. \"So later they added a 'host' — a load balancer — to sort arriving customers across three doors, sending them wherever the line is shortest.\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-06.webp", "alt": "Black Cat-chan drawing two separated squares and three side-by-side squares, illustrating layering and load balancing" },
+      "Migratory-chan looks down at the squares and lines on the ground, thoughtful, then glances again at her phone where the error has already vanished. \"So what I ran into today — was that the old problem of bookkeeping and customer-greeting crammed into one brain?\" Black Cat-chan smiles. \"Could be. Or it could be a problem from a later chapter — because even after splitting things apart, new headaches show up again. But now you at least know: a site 'freezing' was never something you could dismiss with 'the server's bad.' Behind it is a whole history of 'whoever can't take it anymore gets split apart and reassigned.'\"",
+      { "type": "image", "src": "/images/stories/episode-06/scene-07.webp", "alt": "Migratory-chan looking thoughtfully at the diagram, Black Cat-chan smiling" },
+      "Black Cat-chan flicks her tail and points at the three squares she drew earlier. \"But guess what — after splitting the customer-greeting job three ways, do you think that one bookkeeping machine might start struggling too?\" Migratory-chan freezes for a second. \"...oh. It's still just one, this whole time.\" Black Cat-chan just blinks, and says nothing more."
+    ]
+  }
+}

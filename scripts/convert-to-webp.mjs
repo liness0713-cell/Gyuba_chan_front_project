@@ -1,14 +1,17 @@
 #!/usr/bin/env node
-// 把 public/images 下的原图 (png/jpg/jpeg) 就地生成同名 .webp 版本，原图保留不动。
-// 用法: npm run images:webp
+// 把指定目录下的原图 (png/jpg/jpeg) 就地生成同名 .webp 版本，原图保留不动。
+// 用法: npm run images:webp -- public/images/stories/episode-05
+//      不传目录时默认转换 public/images 全部内容
 
 import { readdirSync, statSync } from "node:fs";
-import { join, extname, basename } from "node:path";
+import { join, extname, basename, resolve } from "node:path";
 import sharp from "sharp";
 
 const SOURCE_EXTENSIONS = new Set([".png", ".jpg", ".jpeg"]);
-const IMAGES_DIR = join(process.cwd(), "public", "images");
 const WEBP_QUALITY = 82;
+
+const targetArg = process.argv[2] ?? "public/images";
+const TARGET_DIR = resolve(process.cwd(), targetArg);
 
 function collectImageFiles(dir) {
   const entries = readdirSync(dir, { withFileTypes: true });
@@ -33,9 +36,9 @@ async function convert(filePath) {
 }
 
 async function main() {
-  const files = collectImageFiles(IMAGES_DIR);
+  const files = collectImageFiles(TARGET_DIR);
   if (files.length === 0) {
-    console.log("没有找到需要转换的图片。");
+    console.log(`没有找到需要转换的图片：${TARGET_DIR}`);
     return;
   }
 

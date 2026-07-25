@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "images:webp": "node scripts/convert-images-to-webp.mjs"
+    "images:webp": "node scripts/convert-to-webp.mjs"
   },
   "dependencies": {
     "next": "16.2.10",

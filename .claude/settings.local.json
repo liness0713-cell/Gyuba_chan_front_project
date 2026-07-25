@@ -24,7 +24,15 @@
       "Bash(lsof -i :3000 -sTCP:LISTEN)",
       "Bash(nohup npm run dev)",
       "Read(//tmp/**)",
-      "Bash(node *)"
+      "Bash(node *)",
+      "Bash(npm install *)",
+      "Bash(xargs -0 sed -i '' -e 's#\\\\\\(/images/characters/[a-z]*\\\\/portrait\\\\\\)\\\\.png#\\\\1.webp#g' -e 's#\\\\\\(/images/characters/[a-z]*\\\\/icon\\\\\\)\\\\.png#\\\\1.webp#g' -e 's#\\\\\\(/images/stories/episode-[0-9]*\\\\/cover\\\\\\)\\\\.png#\\\\1.webp#g' -e 's#\\\\\\(/images/stories/episode-[0-9]*\\\\/scene-[0-9]*\\\\\\)\\\\.png#\\\\1.webp#g')",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(git fetch *)",
+      "Bash(git pull *)",
+      "Bash(git stash *)"
     ]
   }
 }
