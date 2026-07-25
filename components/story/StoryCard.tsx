@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import RubyText from "@/components/story/RubyText";
-import type { Story } from "@/lib/content";
+import { formatArcPart, type Story } from "@/lib/content";
 import type { Locale } from "@/lib/i18n";
 
 interface StoryCardProps {
@@ -10,6 +10,25 @@ interface StoryCardProps {
 }
 
 export default function StoryCard({ story, locale }: StoryCardProps) {
+  const series =
+    locale === "ja" ? (
+      <RubyText content={story.series.ja} />
+    ) : locale === "en" ? (
+      story.series.en
+    ) : (
+      story.series.zh
+    );
+
+  const arc =
+    story.arc &&
+    (locale === "ja" ? (
+      <RubyText content={story.arc.ja} />
+    ) : locale === "en" ? (
+      story.arc.en
+    ) : (
+      story.arc.zh
+    ));
+
   const title =
     locale === "ja" ? (
       <RubyText content={story.title.ja} />
@@ -37,6 +56,15 @@ export default function StoryCard({ story, locale }: StoryCardProps) {
         <Image src={story.coverImage} alt="" fill className="object-cover" />
       </div>
       <div className="flex min-w-0 flex-1 flex-col gap-1 p-3 sm:p-4">
+        <span className="text-xs text-[#4a3f35]/60">
+          {series}
+          {arc && story.arcPart && story.arcTotal && (
+            <>
+              {" "}
+              · {arc} · {formatArcPart(locale, story.arcPart, story.arcTotal)}
+            </>
+          )}
+        </span>
         <span className="text-xs text-[#4a3f35]/60">{story.publishedDate}</span>
         <h3 className="text-sm font-bold sm:text-base">{title}</h3>
         <p className="text-xs text-[#4a3f35]/70 sm:text-sm">{summary}</p>

@@ -8,6 +8,7 @@ import {
   getStoryBySlug,
   getCharacterBySlug,
   isStoryImageBlock,
+  formatArcPart,
 } from "@/lib/content";
 import { isValidLocale } from "@/lib/i18n";
 
@@ -51,6 +52,16 @@ export default async function StoryDetailPage({
       story.series.zh
     );
 
+  const arc =
+    story.arc &&
+    (locale === "ja" ? (
+      <RubyText content={story.arc.ja} />
+    ) : locale === "en" ? (
+      story.arc.en
+    ) : (
+      story.arc.zh
+    ));
+
   const title =
     locale === "ja" ? (
       <RubyText content={story.title.ja} />
@@ -72,6 +83,11 @@ export default async function StoryDetailPage({
         <span className="text-xs text-[#4a3f35]/60 sm:text-sm">
           {series} #{String(story.episodeNumber).padStart(2, "0")}
         </span>
+        {arc && story.arcPart && story.arcTotal && (
+          <span className="text-xs text-[#4a3f35]/50 sm:text-sm">
+            {arc} · {formatArcPart(locale, story.arcPart, story.arcTotal)}
+          </span>
+        )}
         <h1 className="text-xl font-bold sm:text-2xl">{title}</h1>
         <span className="text-xs text-[#4a3f35]/60">{story.publishedDate}</span>
       </header>

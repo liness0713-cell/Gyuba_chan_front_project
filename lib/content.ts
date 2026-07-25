@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { Locale } from "./i18n";
 
 // 内容数据类型 + 读取 content/ 目录 JSON 的工具函数。
 // 均只在构建期（Server Component / generateStaticParams）调用，
@@ -92,6 +93,12 @@ export interface Story {
   slug: string;
   episodeNumber: number;
   series: RubyLocalized;
+  /** 季/子系列（如科普篇下的具体主题），旧故事没有这个字段（见第6集起的新结构） */
+  arc?: RubyLocalized;
+  /** 本集在所在季内是第几集，与 arcTotal 搭配使用 */
+  arcPart?: number;
+  /** 所在季总共有几集 */
+  arcTotal?: number;
   title: RubyLocalized;
   publishedDate: string;
   summary: RubyLocalized;
@@ -161,6 +168,13 @@ export function getStoryBySlug(slug: string): Story | undefined {
 
 export function getStoriesByCharacterSlug(slug: string): Story[] {
   return getAllStories().filter((s) => s.featuredCharacters.includes(slug));
+}
+
+/** 「第X集 · 共Y集」这类季内进度文案，供故事列表卡片和详情页共用 */
+export function formatArcPart(locale: Locale, part: number, total: number): string {
+  if (locale === "ja") return `第${part}話 · 全${total}話`;
+  if (locale === "en") return `Part ${part} of ${total}`;
+  return `第${part}集 · 共${total}集`;
 }
 
 export function getSiteMeta(): SiteMeta {
