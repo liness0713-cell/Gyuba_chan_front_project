@@ -19,6 +19,7 @@
     "about": { "zh": "关于本作", "ja": "作品について", "en": "About" }
   },
   "footerNav": {
+    "blog": { "zh": "博客", "ja": "ブログ", "en": "Blog" },
     "creator": { "zh": "关于创作者", "ja": "作者について", "en": "About the Creator" },
     "news": { "zh": "更新记录", "ja": "お知らせ", "en": "News" },
     "contact": { "zh": "联系我们", "ja": "お問い合わせ", "en": "Contact" },

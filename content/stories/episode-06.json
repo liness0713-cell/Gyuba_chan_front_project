@@ -15,10 +15,7 @@
   "arcTotal": 6,
   "title": {
     "zh": "从一台服务器到扛住双十一",
-    "ja": {
-      "kanji": "一台のサーバーからブラックフライデーに耐えるまで",
-      "ruby": "いちだいのさーばーからブラックフライデーにたえるまで"
-    },
+    "ja": "[一台:いちだい]のサーバーからブラックフライデーに[耐:た]えるまで",
     "en": "From One Server to Surviving the Big Sale Day"
   },
   "publishedDate": "2026-07-25",
