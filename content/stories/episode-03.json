@@ -6,6 +6,8 @@
     "ja": { "kanji": "日常編", "ruby": "にちじょうへん" },
     "en": "Slice of Life"
   },
+  "arcPart": 3,
+  "arcTotal": 100,
   "title": {
     "zh": "上野公园的棒球训练",
     "ja": {
