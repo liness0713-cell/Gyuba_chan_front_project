@@ -83,9 +83,10 @@ export default async function StoryDetailPage({
         <span className="text-xs text-[#4a3f35]/60 sm:text-sm">
           {series} #{String(story.episodeNumber).padStart(2, "0")}
         </span>
-        {arc && story.arcPart && story.arcTotal && (
+        {story.arcPart && story.arcTotal && (
           <span className="text-xs text-[#4a3f35]/50 sm:text-sm">
-            {arc} · {formatArcPart(locale, story.arcPart, story.arcTotal)}
+            {arc && <>{arc} · </>}
+            {formatArcPart(locale, story.arcPart, story.arcTotal)}
           </span>
         )}
         <h1 className="text-xl font-bold sm:text-2xl">{title}</h1>
