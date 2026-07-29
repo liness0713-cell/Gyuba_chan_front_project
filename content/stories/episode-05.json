@@ -6,6 +6,8 @@
     "ja": { "kanji": "日常編", "ruby": "にちじょうへん" },
     "en": "Slice of Life"
   },
+  "arcPart": 5,
+  "arcTotal": 100,
   "title": {
     "zh": "加班后的一杯温茶",
     "ja": {
