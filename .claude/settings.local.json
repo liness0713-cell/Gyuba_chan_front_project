@@ -34,7 +34,12 @@
       "Bash(git pull *)",
       "Bash(git stash *)",
       "Bash(pkill -f \"npm run dev\")",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(npm view *)",
+      "Bash(node -e \"console.log\\(require.resolve\\('next-sitemap/package.json'\\)\\)\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(d.get\\('bin'\\)\\); print\\(d.get\\('exports'\\)\\)\")",
+      "Bash(npx next-sitemap *)",
+      "Bash(echo \"exit:$?\")"
     ]
   }
 }
