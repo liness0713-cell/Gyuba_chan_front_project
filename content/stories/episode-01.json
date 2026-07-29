@@ -6,6 +6,8 @@
     "ja": { "kanji": "日常編", "ruby": "にちじょうへん" },
     "en": "Slice of Life"
   },
+  "arcPart": 1,
+  "arcTotal": 100,
   "title": {
     "zh": "牛马酱的清晨",
     "ja": {
