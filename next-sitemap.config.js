@@ -1,7 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 const config = {
   siteUrl: "https://gyuba-chan.com",
-  output: "export",
   outDir: "out",
   generateRobotsTxt: true,
   trailingSlash: true,
