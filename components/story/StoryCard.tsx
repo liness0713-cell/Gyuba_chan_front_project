@@ -58,10 +58,11 @@ export default function StoryCard({ story, locale }: StoryCardProps) {
       <div className="flex min-w-0 flex-1 flex-col gap-1 p-3 sm:p-4">
         <span className="text-xs text-[#4a3f35]/60">
           {series}
-          {arc && story.arcPart && story.arcTotal && (
+          {story.arcPart && story.arcTotal && (
             <>
               {" "}
-              · {arc} · {formatArcPart(locale, story.arcPart, story.arcTotal)}
+              · {arc && <>{arc} · </>}
+              {formatArcPart(locale, story.arcPart, story.arcTotal)}
             </>
           )}
         </span>
