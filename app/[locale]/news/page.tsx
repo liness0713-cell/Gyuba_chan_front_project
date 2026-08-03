@@ -4,9 +4,9 @@ import { isValidLocale } from "@/lib/i18n";
 const CONTENT = {
   heading: { zh: "更新记录", ja: "お知らせ", en: "News" },
   placeholder: {
-    zh: "目前还没有新公告，牛马酱一家正在筹备下一集，敬请期待。",
-    ja: "現在お知らせはありません。牛馬チャン一家は次のエピソードを準備中です。お楽しみに。",
-    en: "No announcements yet. Gyuba-chan's family is busy preparing the next episode — stay tuned.",
+    zh: "目前还没有新公告，牛马酱一家正在筹备下一集，敬请期待。作为牛马，作者正在忙于工作，更新可能会变慢。",
+    ja: "現在お知らせはありません。牛馬チャン一家は次のエピソードを準備中です。お楽しみに。社畜として働いているため、作者は仕事で忙しく、更新が遅くなる可能性があります。",
+    en: "No announcements yet. Gyuba-chan's family is busy preparing the next episode — stay tuned.As a corporate slave, the author is busy with work, so updates may become less frequent.",
   },
 } as const;
 
